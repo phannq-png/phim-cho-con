@@ -29,7 +29,8 @@ function showMessage(text) {
 function refreshButtons() {
   const ready = castContext !== null && !busy;
   document.querySelectorAll(".play").forEach((button) => (button.disabled = !ready));
-  stopButton.disabled = !castContext?.getCurrentSession();
+  // Stays enabled without a session: the video may have been started by another phone
+  stopButton.disabled = !castContext || (busy && !castContext.getCurrentSession());
 }
 
 // --- Progress, remembered on this phone only ---
@@ -310,7 +311,19 @@ function connectPlayer() {
   showPlayerState();
 }
 
-stopButton.addEventListener("click", () => castContext?.getCurrentSession()?.endSession(true));
+stopButton.addEventListener("click", async () => {
+  try {
+    // Choosing the TV joins what it is already playing, which can then be stopped
+    if (!castContext.getCurrentSession()) {
+      showMessage("Chọn TV để dừng…");
+      await castContext.requestSession();
+    }
+    castContext.getCurrentSession().endSession(true);
+  } catch (error) {
+    console.error("Stop failed", error);
+    showMessage(describeError(error));
+  }
+});
 
 try {
   const response = await fetch("collections.json");
