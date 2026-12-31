@@ -1,7 +1,8 @@
 [
   {
     "id": "anpanman-episodes-1-600",
-    "title": "Anpanman (tập ngắn)",
+    "series": "Anpanman",
+    "title": "Tập ngắn",
     "numbering": "title",
     "start": "140",
     "episodes": [
@@ -4894,7 +4895,8 @@
   },
   {
     "id": "anpanman-films",
-    "title": "Anpanman (phim dài)",
+    "series": "Anpanman",
+    "title": "Tập dài",
     "episodes": [
       {
         "title": "Anpanman - Film 1989",
@@ -4940,6 +4942,2068 @@
         "title": "Anpanman - Film 2022",
         "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%202022.mp4",
         "duration_seconds": 3709
+      }
+    ]
+  },
+  {
+    "id": "2005_20260923",
+    "series": "Doraemon",
+    "title": "Tập ngắn",
+    "title_pattern": "Broadcast (\\d+)",
+    "numbering": "title",
+    "episodes": [
+      {
+        "title": "Doraemon - 0001",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200001%20%C2%A6%20TV%20Special%2001%20%5BStory%200001%20%E2%80%A2%200002%20%E2%80%A2%200003%5D%20%28EX-CS1%201280x720%29.mp4",
+        "duration_seconds": 2654
+      },
+      {
+        "title": "Doraemon - 0002",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200002%20%5BStory%200004%20%E2%80%A2%200005%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0003",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200003%20%5BStory%200006%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0004",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200004%20%5BStory%200007%20%E2%80%A2%200008%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0005",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200005%20%5BStory%200009%20%E2%80%A2%200010%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0006",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200006%20%5BStory%200011%20%E2%80%A2%200012%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0007",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200007%20%5BStory%200013%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0008",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200008%20%5BStory%200014%20%E2%80%A2%200015%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0009",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200009%20%5BStory%200016%20%E2%80%A2%200017%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0010",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200010%20%5BStory%200018%20%E2%80%A2%200019%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0011",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200011%20%5BStory%200020%20%E2%80%A2%200021%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0012",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200012%20%C2%A6%20TV%20Special%2002%20%5BStory%200022%20%E2%80%A2%200023%20%E2%80%A2%200024%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2522
+      },
+      {
+        "title": "Doraemon - 0013",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200013%20%5BStory%200025%20%E2%80%A2%200026%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0014",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200014%20%5BStory%200027%20%E2%80%A2%200028%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0015",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200015%20%5BStory%200029%20%E2%80%A2%200030%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0016",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200016%20%5BStory%200031%20%E2%80%A2%200032%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0017",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200017%20%5BStory%200033%20%E2%80%A2%200034%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0018",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200018%20%5BStory%200035%20%E2%80%A2%200036%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0019",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200019%20%5BStory%200037%20%E2%80%A2%200038%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0020",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200020%20%5BStory%200039%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1440
+      },
+      {
+        "title": "Doraemon - 0021",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200021%20%5BStory%200040%20%E2%80%A2%200041%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0022",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200022%20%5BStory%200042%20%E2%80%A2%200043%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0023",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200023%20%5BStory%200044%20%E2%80%A2%200045%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0024",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200024%20%C2%A6%20TV%20Special%2003%20%5BStory%200046%20%E2%80%A2%200047%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2296
+      },
+      {
+        "title": "Doraemon - 0025",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200025%20%5BStory%200048%20%E2%80%A2%200049%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0026",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200026%20%5BStory%200050%20%E2%80%A2%200051%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1455
+      },
+      {
+        "title": "Doraemon - 0027",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200027%20%5BStory%200052%20%E2%80%A2%200053%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0028",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200028%20%5BStory%200054%20%E2%80%A2%200055%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0029",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200029%20%5BStory%200056%20%E2%80%A2%200057%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0030",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200030%20%5BStory%200058%20%E2%80%A2%200059%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0031",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200031%20%5BStory%200060%20%E2%80%A2%200061%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0032",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200032%20%C2%A6%20TV%20Special%2004%20%5BStory%200062%20%E2%80%A2%200063%20%E2%80%A2%200064%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 5039
+      },
+      {
+        "title": "Doraemon - 0033",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200033%20%5BStory%200065%20%E2%80%A2%200066%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0034",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200034%20%5BStory%200067%20%E2%80%A2%200068%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0035",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200035%20%5BStory%200069%20%E2%80%A2%200070%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0036",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200036%20%5BStory%200071%20%E2%80%A2%200072%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0037",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200037%20%5BStory%200073%20%E2%80%A2%200074%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0038",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200038%20%5BStory%200075%20%E2%80%A2%200076%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0039",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200039%20%C2%A6%20TV%20Special%2005%20%5BStory%200077%20%E2%80%A2%200078%20%E2%80%A2%200079%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2365
+      },
+      {
+        "title": "Doraemon - 0041",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200041%20%5BStory%200081%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1319
+      },
+      {
+        "title": "Doraemon - 0042",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200042%20%5BStory%200082%20%E2%80%A2%20003%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0043",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200043%20%C2%A6%20TV%20Special%2006%20%5BStory%200084%20%E2%80%A2%200085%20%E2%80%A2%200086%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2430
+      },
+      {
+        "title": "Doraemon - 0044",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200044%20%5BStory%200087%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1140
+      },
+      {
+        "title": "Doraemon - 0045",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200045%20%5BStory%200088%20%E2%80%A2%200089%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1260
+      },
+      {
+        "title": "Doraemon - 0046",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200046%20%5BStory%200090%20%E2%80%A2%200091%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0047",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200047%20%5BStory%200092%20%E2%80%A2%200093%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0048",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200048%20%5BStory%200094%20%E2%80%A2%200095%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0049",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200049%20%5BStory%200096%20%E2%80%A2%200097%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0050",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200050%20%5BStory%200098%20%E2%80%A2%200099%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0051",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200051%20%5BStory%200100%20%E2%80%A2%200101%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1323
+      },
+      {
+        "title": "Doraemon - 0052",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200052%20%5BStory%200102%20%E2%80%A2%200103%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0053",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200053%20%5BStory%200104%20%E2%80%A2%200105%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0054",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200054%20%C2%A6%20TV%20Special%2007%20%5BStory%200106%20%E2%80%A2%200107%20%E2%80%A2%200108%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2485
+      },
+      {
+        "title": "Doraemon - 0055",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200055%20%5BStory%200109%20%E2%80%A2%200110%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0056",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200056%20%5BStory%200111%20%E2%80%A2%200112%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0057",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200057%20%5BStory%200113%20%E2%80%A2%200114%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0058",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200058%20%5BStory%200115%20%E2%80%A2%200116%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0059",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200059%20%5BStory%200117%20%E2%80%A2%200118%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1300
+      },
+      {
+        "title": "Doraemon - 0060",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200060%20%5BStory%200119%20%E2%80%A2%200120%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0061",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200061%20%5BStory%200121%20%E2%80%A2%200122%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0062",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200062%20%C2%A6%20TV%20Special%2008%20%5BStory%200123%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2279
+      },
+      {
+        "title": "Doraemon - 0063",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200063%20%5BStory%200124%20%E2%80%A2%200125%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0065",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200065%20%5BStory%200126%20%E2%80%A2%200127%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0066",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200066%20%5BStory%200128%20%E2%80%A2%200129%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0067",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200067%20%5BStory%200130%20%E2%80%A2%200131%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1319
+      },
+      {
+        "title": "Doraemon - 0068",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200068%20%5BStory%200132%20%E2%80%A2%200133%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0069",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200069%20%5BStory%200134%20%E2%80%A2%200135%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1300
+      },
+      {
+        "title": "Doraemon - 0070",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200070%20%5BStory%200136%20%E2%80%A2%200137%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1285
+      },
+      {
+        "title": "Doraemon - 0071",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200071%20%5BStory%200138%20%E2%80%A2%200139%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1285
+      },
+      {
+        "title": "Doraemon - 0072",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200072%20%C2%A6%20TV%20Special%2009%20%5BStory%200140%20%E2%80%A2%200141%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1789
+      },
+      {
+        "title": "Doraemon - 0073",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200073%20%5BStory%200142%20%E2%80%A2%200143%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0074",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200074%20%C2%A6%20TV%20Special%2010%20%5BStory%200144%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2490
+      },
+      {
+        "title": "Doraemon - 0075",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200075%20%5BStory%200145%20%E2%80%A2%200146%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0076",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200076%20%5BStory%200147%20%E2%80%A2%200148%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0077",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200077%20%5BStory%200149%20%E2%80%A2%200150%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0078",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200078%20%5BStory%200151%20%E2%80%A2%200152%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0079",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200079%20%5BStory%200153%20%E2%80%A2%200154%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0080",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200080%20%5BStory%200155%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0081",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200081%20%5BStory%200156%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0082",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200082%20%C2%A6%20TV%20Special%2011%20%5BStory%200157%20%E2%80%A2%200158%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2070
+      },
+      {
+        "title": "Doraemon - 0084",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200084%20%5BStory%200160%20%E2%80%A2%200161%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0086",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200086%20%C2%A6%20TV%20Special%2013%20%5BStory%200165%20%E2%80%A2%200166%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1319
+      },
+      {
+        "title": "Doraemon - 0087",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200087%20%5BStory%200167%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0088",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200088%20%5BStory%200168%20%E2%80%A2%200169%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0089",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200089%20%5BStory%200170%20%E2%80%A2%200171%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0090",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200090%20%5BStory%200172%20%E2%80%A2%200173%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0091",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200091%20%5BStory%200174%20%E2%80%A2%200175%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0092",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200092%20%5BStory%200176%20%E2%80%A2%200177%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0093",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200093%20%5BStory%200178%20%E2%80%A2%200179%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0094",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200094%20%C2%A6%20TV%20Special%2014%20%5BStory%200180%5D%20%28EX-CS2%201280x720%29.mp4",
+        "duration_seconds": 2486
+      },
+      {
+        "title": "Doraemon - 0095",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200095%20%5BStory%200181%20%E2%80%A2%200182%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0097",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200097%20%5BStory%200184%20%E2%80%A2%200185%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1385
+      },
+      {
+        "title": "Doraemon - 0098",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200098%20%5BStory%200186%20%E2%80%A2%200187%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1385
+      },
+      {
+        "title": "Doraemon - 0099",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200099%20%5BStory%200188%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1375
+      },
+      {
+        "title": "Doraemon - 0100",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200100%20%5BStory%200189%20%E2%80%A2%200190%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0101",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200101%20%5BStory%200191%20%E2%80%A2%200192%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1320
+      },
+      {
+        "title": "Doraemon - 0102",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200102%20%C2%A6%20TV%20Special%2015%20%5BStory%200193%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2454
+      },
+      {
+        "title": "Doraemon - 0103",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200103%20%5BStory%200194%20%E2%80%A2%200195%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0104",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200104%20%5BStory%200196%20%E2%80%A2%200197%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0105",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200105%20%5BStory%200198%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1282
+      },
+      {
+        "title": "Doraemon - 0106",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200106%20%5BStory%200199%20%E2%80%A2%200200%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0107",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200107%20%5BStory%200201%20%E2%80%A2%200202%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1279
+      },
+      {
+        "title": "Doraemon - 0108",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200108%20%5BStory%200203%20%E2%80%A2%200204%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1199
+      },
+      {
+        "title": "Doraemon - 0109",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200109%20%C2%A6%20TV%20Special%2016%20%5BStory%200205%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2426
+      },
+      {
+        "title": "Doraemon - 0110",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200110%20%C2%A6%20TV%20Special%2017%20%5BStory%200206%20%E2%80%A2%200207%20%E2%80%A2%200208%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 3959
+      },
+      {
+        "title": "Doraemon - 0111",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200111%20%5BStory%200209%20%E2%80%A2%200210%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0112",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200112%20%5BStory%200211%20%E2%80%A2%200212%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0113",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200113%20%5BStory%200213%20%E2%80%A2%200214%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0114",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200114%20%5BStory%200215%20%E2%80%A2%200216%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0115",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200115%20%5BStory%200217%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0116",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200116%20%5BStory%200218%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0117",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200117%20%5BStory%200219%20%E2%80%A2%200220%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0118",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200118%20%5BStory%200221%20%E2%80%A2%200222%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0119",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200119%20%C2%A6%20TV%20Special%2018%20%5BStory%200223%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1880
+      },
+      {
+        "title": "Doraemon - 0120",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200120%20%5BStory%200224%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1285
+      },
+      {
+        "title": "Doraemon - 0123",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200123%20%5BStory%200229%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1359
+      },
+      {
+        "title": "Doraemon - 0124",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200124%20%5BStory%200230%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1360
+      },
+      {
+        "title": "Doraemon - 0125",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200125%20%5BStory%200231%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1357
+      },
+      {
+        "title": "Doraemon - 0126",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200126%20%5BStory%200232%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0127",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200127%20%5BStory%200233%20%E2%80%A2%200234%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1360
+      },
+      {
+        "title": "Doraemon - 0128",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200128%20%5BStory%200235%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1354
+      },
+      {
+        "title": "Doraemon - 0129",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200129%20%5BStory%200236%20%E2%80%A2%200237%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1444
+      },
+      {
+        "title": "Doraemon - 0130",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200130%20%5BStory%200238%20%E2%80%A2%200239%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1360
+      },
+      {
+        "title": "Doraemon - 0131",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200131%20%5BStory%200240%20%E2%80%A2%200241%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Doraemon - 0132",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200132%20%C2%A6%20TV%20Special%2021%20%5BStory%200242%5D%20%28EX-CS2%201280x720%29.mp4",
+        "duration_seconds": 2429
+      },
+      {
+        "title": "Doraemon - 0133",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200133%20%5BStory%200243%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0134",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200134%20%5BStory%200244%20%E2%80%A2%200245%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0135",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200135%20%5BStory%200246%20%E2%80%A2%200247%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1449
+      },
+      {
+        "title": "Doraemon - 0136",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200136%20%5BStory%200248%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0137",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200137%20%5BStory%200249%20%E2%80%A2%200250%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1445
+      },
+      {
+        "title": "Doraemon - 0138",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200138%20%5BStory%200251%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0139",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200139%20%5BStory%200252%5D%20%28EX-CS1%201280x720%29.mp4",
+        "duration_seconds": 1265
+      },
+      {
+        "title": "Doraemon - 0140",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200140%20%5BStory%200253%20%E2%80%A2%200254%5D%20%28EX-CS1%201280x720%29.mp4",
+        "duration_seconds": 1231
+      },
+      {
+        "title": "Doraemon - 0141",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200141%20%C2%A6%20TV%20Special%2022%20%5BStory%200255%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2440
+      },
+      {
+        "title": "Doraemon - 0142",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200142%20%5BStory%200256%20%E2%80%A2%200257%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1449
+      },
+      {
+        "title": "Doraemon - 0143",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200143%20%5BStory%200258%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0144",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200144%20%5BStory%200259%20%E2%80%A2%200260%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1435
+      },
+      {
+        "title": "Doraemon - 0145",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200145%20%C2%A6%20TV%20Special%2023%20%5BStory%200261%20%E2%80%A2%200262%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2490
+      },
+      {
+        "title": "Doraemon - 0146",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200146%20%5BStory%200263%20%E2%80%A2%200264%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0147",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200147%20%5BStory%200265%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1450
+      },
+      {
+        "title": "Doraemon - 0149",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200149%20%5BStory%200267%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1448
+      },
+      {
+        "title": "Doraemon - 0150",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200150%20%5BStory%200268%20%E2%80%A2%200269%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0151",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200151%20%5BStory%200270%20%E2%80%A2%200271%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0152",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200152%20%5BStory%200272%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0153",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200153%20%5BStory%200273%20%E2%80%A2%200274%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0154",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200154%20%C2%A6%20TV%20Special%2024%20%5BStory%200275%20%E2%80%A2%200276%20%E2%80%A2%200277%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 5551
+      },
+      {
+        "title": "Doraemon - 0155",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200155%20%5BStory%200278%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1350
+      },
+      {
+        "title": "Doraemon - 0156",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200156%20%5BStory%200279%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1326
+      },
+      {
+        "title": "Doraemon - 0157",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200157%20%5BStory%200280%20%E2%80%A2%200281%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Doraemon - 0159",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200159%20%5BStory%200282%20%E2%80%A2%200283%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1370
+      },
+      {
+        "title": "Doraemon - 0162",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200162%20%C2%A6%20TV%20Special%2025%20%5BStory%200286%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1890
+      },
+      {
+        "title": "Doraemon - 0163",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200163%20%5BStory%200287%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0164",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200164%20%C2%A6%20TV%20Special%2026%20%5BStory%200288%20%E2%80%A2%200289%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2818
+      },
+      {
+        "title": "Doraemon - 0166",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200166%20%5BStory%200290%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0167",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200167%20%5BStory%200291%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0168",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200168%20%5BStory%200292%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0169",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200169%20%5BStory%200293%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0170",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200170%20%5BStory%200294%20%E2%80%A2%200295%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1283
+      },
+      {
+        "title": "Doraemon - 0171",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200171%20%5BStory%200296%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0172",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200172%20%5BStory%200297%20%E2%80%A2%200298%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1287
+      },
+      {
+        "title": "Doraemon - 0173",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200173%20%5BStory%200299%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1260
+      },
+      {
+        "title": "Doraemon - 0174",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200174%20%C2%A6%20TV%20Special%2027%20%5BStory%200300%5D%20%28EX-CS2%201280x720%29.mp4",
+        "duration_seconds": 2485
+      },
+      {
+        "title": "Doraemon - 0175",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200175%20%5BStory%200301%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0176",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200176%20%5BStory%200302%20%E2%80%A2%200303%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1285
+      },
+      {
+        "title": "Doraemon - 0177",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200177%20%5BStory%200304%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0178",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200178%20%5BStory%200305%20%E2%80%A2%200306%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0179",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200179%20%5BStory%200307%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0180",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200180%20%5BStory%200308%5D%20%28EX-CS1%201280x720%29.mp4",
+        "duration_seconds": 1348
+      },
+      {
+        "title": "Doraemon - 0181",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200181%20%5BStory%200309%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0182",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200182%20%5BStory%200310%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1259
+      },
+      {
+        "title": "Doraemon - 0183",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200183%20%5BStory%200311%20%E2%80%A2%200312%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1260
+      },
+      {
+        "title": "Doraemon - 0184",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200184%20%5BStory%200313%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1260
+      },
+      {
+        "title": "Doraemon - 0185",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200185%20%C2%A6%20TV%20Special%2028%20%5BStory%200314%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2390
+      },
+      {
+        "title": "Doraemon - 0186",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200186%20%5BStory%200315%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1285
+      },
+      {
+        "title": "Doraemon - 0187",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200187%20%5BStory%200316%20%E2%80%A2%200317%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1286
+      },
+      {
+        "title": "Doraemon - 0188",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200188%20%5BStory%200318%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0189",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200189%20%5BStory%200319%20%E2%80%A2%200320%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1282
+      },
+      {
+        "title": "Doraemon - 0190",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200190%20%5BStory%200321%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0191",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200191%20%5BStory%200322%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0192",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200192%20%5BStory%200323%20%E2%80%A2%200324%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1287
+      },
+      {
+        "title": "Doraemon - 0193",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200193%20%5BStory%200325%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1272
+      },
+      {
+        "title": "Doraemon - 0194",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200194%20%5BStory%200326%20%E2%80%A2%200327%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1259
+      },
+      {
+        "title": "Doraemon - 0195",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200195%20%C2%A6%20TV%20Special%2029%20%5BStory%200328%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1919
+      },
+      {
+        "title": "Doraemon - 0196",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200196%20%C2%A6%20TV%20Special%2030%20%5BStory%200329%20%E2%80%A2%200180%20%28rerun%29%20%E2%80%A2%200246%20%28rerun%29%20%E2%80%A2%200330%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 5940
+      },
+      {
+        "title": "Doraemon - 0197",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200197%20%5BStory%200331%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0198",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200198%20%5BStory%200332%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0199",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200199%20%5BStory%200333%20%E2%80%A2%200334%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1274
+      },
+      {
+        "title": "Doraemon - 0200",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200200%20%5BStory%200335%20%E2%80%A2%200336%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1275
+      },
+      {
+        "title": "Doraemon - 0201",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200201%20%5BStory%200337%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1275
+      },
+      {
+        "title": "Doraemon - 0202",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200202%20%5BStory%200338%20%E2%80%A2%200339%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1259
+      },
+      {
+        "title": "Doraemon - 0203",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200203%20%C2%A6%20TV%20Special%2031%20%5BStory%200340%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1888
+      },
+      {
+        "title": "Doraemon - 0204",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200204%20%5BStory%200341%20%E2%80%A2%200342%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1275
+      },
+      {
+        "title": "Doraemon - 0205",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200205%20%C2%A6%20TV%20Special%2032%20%5BStory%200343%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0207",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200207%20%5BStory%200344%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0208",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200208%20%5BStory%200345%20%E2%80%A2%200346%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0209",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200209%20%5BStory%200347%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0210",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200210%20%5BStory%200348%20%E2%80%A2%200349%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0211",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200211%20%5BStory%200350%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0212",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200212%20%5BStory%200351%20%E2%80%A2%200352%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0213",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200213%20%5BStory%200353%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0214",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200214%20%5BStory%200354%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0215",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200215%20%C2%A6%20TV%20Special%2033%20%5BStory%200355%20%E2%80%A2%200266%20%28rerun%29%5D%20%28EX-CS2%201280x720%29.mp4",
+        "duration_seconds": 2335
+      },
+      {
+        "title": "Doraemon - 0216",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200216%20%5BStory%200356%20%E2%80%A2%200357%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0217",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200217%20%5BStory%200358%20%E2%80%A2%200359%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0218",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200218%20%5BStory%200360%20%E2%80%A2%200361%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0219",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200219%20%5BStory%200362%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0220",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200220%20%5BStory%200363%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1297
+      },
+      {
+        "title": "Doraemon - 0221",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200221%20%5BStory%200364%20%E2%80%A2%200365%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1299
+      },
+      {
+        "title": "Doraemon - 0222",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200222%20%5BStory%200366%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0223",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200223%20%5BStory%200367%20%E2%80%A2%200368%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1237
+      },
+      {
+        "title": "Doraemon - 0224",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200224%20%C2%A6%20TV%20Special%2034%20%5BStory%200369%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2524
+      },
+      {
+        "title": "Doraemon - 0225",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200225%20%5BStory%200370%20%E2%80%A2%20371%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0226",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200226%20%5BStory%200372%20%E2%80%A2%20373%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0227",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200227%20%5BStory%200374%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0228",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200228%20%5BStory%200375%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0229",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200229%20%5BStory%200376%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0230",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200230%20%5BStory%200377%20%E2%80%A2%200378%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0231",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200231%20%5BStory%200379%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0232",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200232%20%5BStory%200380%20%E2%80%A2%200381%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0233",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200233%20%5BStory%200382%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0234",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200234%20%C2%A6%20TV%20Special%2035%20%5BStory%200383%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2136
+      },
+      {
+        "title": "Doraemon - 0236",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200236%20%5BStory%200384%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0237",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200237%20%5BStory%200385%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0238",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200238%20%5BStory%200386%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0239",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200239%20%5BStory%200387%20%E2%80%A2%200388%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1289
+      },
+      {
+        "title": "Doraemon - 0241",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200241%20%5BStory%200391%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0242",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200242%20%5BStory%200392%20%E2%80%A2%200393%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0246",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200246%20%28Broadcast%200244%29%20%5BStory%200396%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0247",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200247%20%C2%A6%20TV%20Special%2040%20%5BStory%200397%5D%20%28EX-CS2%201280x720%29.mp4",
+        "duration_seconds": 645
+      },
+      {
+        "title": "Doraemon - 0248",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200248%20%5BStory%200399%20%E2%80%A2%200400%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0249",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200249%20%5BStory%200401%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0250",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200250%20%5BStory%200402%20%E2%80%A2%200403%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0251",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200251%20%5BStory%200404%20%E2%80%A2%200405%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0252",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200252%20%5BStory%200406%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0253",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200253%20%5BStory%200407%20%E2%80%A2%200408%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1378
+      },
+      {
+        "title": "Doraemon - 0254",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200254%20%5BStory%200409%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0255",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200255%20%5BStory%200410%20%E2%80%A2%200411%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1378
+      },
+      {
+        "title": "Doraemon - 0256",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200256%20%5BStory%200412%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0257",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200257%20%5BStory%200413%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0258",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200258%20%5BStory%200414%20%E2%80%A2%200415%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1373
+      },
+      {
+        "title": "Doraemon - 0259",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200259%20%5BStory%200416%20%E2%80%A2%200417%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1350
+      },
+      {
+        "title": "Doraemon - 0260",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200260%20%5BStory%200418%20%E2%80%A2%200419%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1375
+      },
+      {
+        "title": "Doraemon - 0261",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200261%20%5BStory%200420%20%E2%80%A2%200421%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1354
+      },
+      {
+        "title": "Doraemon - 0262",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200262%20%5BStory%200422%20%E2%80%A2%200423%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0263",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200263%20%5BStory%200424%20%E2%80%A2%200425%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0264",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200264%20%5BStory%200426%20%E2%80%A2%200427%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1350
+      },
+      {
+        "title": "Doraemon - 0265",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200265%20%5BStory%200428%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1371
+      },
+      {
+        "title": "Doraemon - 0266",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200266%20%C2%A6%20TV%20Special%2041%20%5BStory%200429%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2510
+      },
+      {
+        "title": "Doraemon - 0267",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200267%20%5BStory%200430%20%E2%80%A2%200431%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1373
+      },
+      {
+        "title": "Doraemon - 0268",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200268%20%5BStory%200432%20%E2%80%A2%200433%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1373
+      },
+      {
+        "title": "Doraemon - 0269",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200269%20%5BStory%200434%20%E2%80%A2%200435%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1373
+      },
+      {
+        "title": "Doraemon - 0270",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200270%20%5BStory%200436%20%E2%80%A2%200437%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1373
+      },
+      {
+        "title": "Doraemon - 0271",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200271%20%5BStory%200438%20%E2%80%A2%200439%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1373
+      },
+      {
+        "title": "Doraemon - 0272",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200272%20%5BStory%200440%20%E2%80%A2%200441%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1383
+      },
+      {
+        "title": "Doraemon - 0273",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200273%20%5BStory%200442%20%E2%80%A2%200443%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1343
+      },
+      {
+        "title": "Doraemon - 0274",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200274%20%5BStory%200444%20%E2%80%A2%200445%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0275",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200275%20%5BStory%200446%20%E2%80%A2%200447%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0276",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200276%20%5BStory%200448%20%E2%80%A2%200449%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0278",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200278%20%5BStory%200450%20%E2%80%A2%200451%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1295
+      },
+      {
+        "title": "Doraemon - 0279",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200279%20%5BStory%200452%20%E2%80%A2%200453%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1291
+      },
+      {
+        "title": "Doraemon - 0280",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200280%20%5BStory%200454%20%E2%80%A2%200455%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1295
+      },
+      {
+        "title": "Doraemon - 0281",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200281%20%5BStory%200456%20%E2%80%A2%200457%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1294
+      },
+      {
+        "title": "Doraemon - 0282",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200282%20%5BStory%200458%20%E2%80%A2%200459%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0283",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200283%20%5BStory%200460%20%E2%80%A2%200461%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0284",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200284%20%5BStory%200462%20%E2%80%A2%200463%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0285",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200285%20%5BStory%200464%20%E2%80%A2%200465%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0287",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200287%20%5BStory%200467%20%E2%80%A2%200468%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1290
+      },
+      {
+        "title": "Doraemon - 0289",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200289%20%5BStory%200469%20%E2%80%A2%200470%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1309
+      },
+      {
+        "title": "Doraemon - 0290",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200290%20%5BStory%200471%20%E2%80%A2%200472%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1339
+      },
+      {
+        "title": "Doraemon - 0291",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200291%20%5BStory%200473%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1296
+      },
+      {
+        "title": "Doraemon - 0292",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200292%20%5BStory%200474%20%E2%80%A2%200475%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1359
+      },
+      {
+        "title": "Doraemon - 0293",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200293%20%5BStory%200476%20%E2%80%A2%200477%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0294",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200294%20%5BStory%200478%20%E2%80%A2%200479%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0295",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200295%20%5BStory%200480%20%E2%80%A2%200481%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0296",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200296%20%5BStory%200482%20%E2%80%A2%200483%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0297",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200297%20%5BStory%200484%20%E2%80%A2%200485%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1359
+      },
+      {
+        "title": "Doraemon - 0298",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200298%20%5BStory%200486%20%E2%80%A2%200487%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0299",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200299%20%5BStory%200488%20%E2%80%A2%200489%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0300",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200300%20%5BStory%200490%20%E2%80%A2%200491%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0301",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200301%20%5BStory%200492%20%E2%80%A2%200493%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1344
+      },
+      {
+        "title": "Doraemon - 0302",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200302%20%5BStory%200494%20%E2%80%A2%200495%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0303",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200303%20%5BStory%200496%20%E2%80%A2%200497%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1339
+      },
+      {
+        "title": "Doraemon - 0304",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200304%20%5BStory%200498%20%E2%80%A2%200499%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0305",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200305%20%5BStory%200500%20%E2%80%A2%200501%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0306",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200306%20%5BStory%200502%20%E2%80%A2%200503%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0307",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200307%20%C2%A6%20TV%20Special%2044%20%5BStory%200504%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2477
+      },
+      {
+        "title": "Doraemon - 0308",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200308%20%5BStory%200505%20%E2%80%A2%200506%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0309",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200309%20%5BStory%200507%20%E2%80%A2%200508%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0310",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200310%20%5BStory%200509%20%E2%80%A2%200510%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0311",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200311%20%5BStory%200511%20%E2%80%A2%200512%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0312",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200312%20%5BStory%200513%20%E2%80%A2%200514%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0313",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200313%20%5BStory%200515%20%E2%80%A2%200516%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0314",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200314%20%5BStory%200517%20%E2%80%A2%200518%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0315",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200315%20%5BStory%200519%20%E2%80%A2%200520%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1309
+      },
+      {
+        "title": "Doraemon - 0316",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200316%20%5BStory%200521%20%E2%80%A2%200522%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1339
+      },
+      {
+        "title": "Doraemon - 0317",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200317%20%C2%A6%20TV%20Special%2045%20%5BStory%200523%20%E2%80%A2%200524%20%E2%80%A2%200525%20%E2%80%A2%200526%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2540
+      },
+      {
+        "title": "Doraemon - 0318",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200318%20%5BStory%200527%20%E2%80%A2%200528%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1275
+      },
+      {
+        "title": "Doraemon - 0319",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200319%20%5BStory%200529%20%E2%80%A2%200530%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1305
+      },
+      {
+        "title": "Doraemon - 0320",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200320%20%5BStory%200531%20%E2%80%A2%200532%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1305
+      },
+      {
+        "title": "Doraemon - 0321",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200321%20%5BStory%200533%20%E2%80%A2%200534%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1305
+      },
+      {
+        "title": "Doraemon - 0322",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200322%20%5BStory%200535%20%E2%80%A2%200536%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1305
+      },
+      {
+        "title": "Doraemon - 0323",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200323%20%5BStory%200537%20%E2%80%A2%200538%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1305
+      },
+      {
+        "title": "Doraemon - 0324",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200324%20%5BStory%200539%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1080
+      },
+      {
+        "title": "Doraemon - 0326",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200326%20%5BStory%200540%20%E2%80%A2%200541%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1352
+      },
+      {
+        "title": "Doraemon - 0327",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200327%20%5BStory%200542%20%E2%80%A2%200543%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0328",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200328%20%5BStory%200544%20%E2%80%A2%200545%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0329",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200329%20%5BStory%200546%20%E2%80%A2%200547%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1350
+      },
+      {
+        "title": "Doraemon - 0330",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200330%20%5BStory%200548%20%E2%80%A2%200549%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0331",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200331%20%5BStory%200550%20%E2%80%A2%200551%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1359
+      },
+      {
+        "title": "Doraemon - 0332",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200332%20%5BStory%200552%20%E2%80%A2%200553%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0333",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200333%20%5BStory%200554%20%E2%80%A2%200555%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0334",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200334%20%5BStory%200556%20%E2%80%A2%200557%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1349
+      },
+      {
+        "title": "Doraemon - 0335",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200335%20%5BStory%200558%20%E2%80%A2%200559%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1358
+      },
+      {
+        "title": "Doraemon - 0336",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200336%20%5BStory%200560%20%E2%80%A2%200561%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1344
+      },
+      {
+        "title": "Doraemon - 0337",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200337%20%5BStory%200562%20%E2%80%A2%200563%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1339
+      },
+      {
+        "title": "Doraemon - 0338",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200338%20%C2%A6%20TV%20Special%2046%20%5BStory%200564%20%E2%80%A2%200565%20%E2%80%A2%200566%5D%20%28EX%201280x720%29.ia.mp4",
+        "duration_seconds": 2673
+      },
+      {
+        "title": "Doraemon - 0339",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200339%20%5BStory%200567%20%E2%80%A2%200568%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1344
+      },
+      {
+        "title": "Doraemon - 0340",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200340%20%5BStory%200569%20%E2%80%A2%200570%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1344
+      },
+      {
+        "title": "Doraemon - 0341",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200341%20%5BStory%200571%20%E2%80%A2%200572%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1344
+      },
+      {
+        "title": "Doraemon - 0342",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200342%20%5BStory%200573%20%E2%80%A2%200574%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1336
+      },
+      {
+        "title": "Doraemon - 0343",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200343%20%5BStory%200575%20%E2%80%A2%200576%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1359
+      },
+      {
+        "title": "Doraemon - 0344",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200344%20%C2%A6%20TV%20Special%2047%20%5BStory%200577%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2535
+      },
+      {
+        "title": "Doraemon - 0345",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200345%20%5BStory%200578%20%E2%80%A2%200579%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0346",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200346%20%5BStory%200580%20%E2%80%A2%200581%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1365
+      },
+      {
+        "title": "Doraemon - 0347",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200347%20%5BStory%200582%20%E2%80%A2%200583%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1364
+      },
+      {
+        "title": "Doraemon - 0348",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200348%20%5BStory%200584%20%E2%80%A2%200585%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1379
+      },
+      {
+        "title": "Doraemon - 0349",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200349%20%5BStory%200586%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1380
+      },
+      {
+        "title": "Doraemon - 0350",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200350%20%C2%A6%20TV%20Special%2048%20%5BStory%200587%20%E2%80%A2%200588%20%E2%80%A2%200589%5D%20%28EX%201280x720%29.mp4",
+        "duration_seconds": 2763
+      },
+      {
+        "title": "Doraemon - 0351",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200351%20%5BStory%200590%20%E2%80%A2%200591%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1344
+      },
+      {
+        "title": "Doraemon - 0352",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200352%20%C2%A6%20TV%20Special%2049%20%5BStory%200592%20%E2%80%A2%200593%20%E2%80%A2%200594%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2415
+      },
+      {
+        "title": "Doraemon - 0353",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200353%20%5BStory%200595%20%E2%80%A2%200596%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1304
+      },
+      {
+        "title": "Doraemon - 0354",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200354%20%5BStory%200597%20%E2%80%A2%200598%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1328
+      },
+      {
+        "title": "Doraemon - 0355",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200355%20%5BStory%200599%20%E2%80%A2%200600%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1328
+      },
+      {
+        "title": "Doraemon - 0356",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200356%20%5BStory%200601%20%E2%80%A2%200602%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1328
+      },
+      {
+        "title": "Doraemon - 0357",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200357%20%5BStory%200603%20%E2%80%A2%200604%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1329
+      },
+      {
+        "title": "Doraemon - 0359",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200359%20%5BStory%200605%20%E2%80%A2%200606%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1329
+      },
+      {
+        "title": "Doraemon - 0360",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200360%20%5BStory%200607%20%E2%80%A2%200608%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0361",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200361%20%5BStory%200609%20%E2%80%A2%200610%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0362",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200362%20%5BStory%200611%20%E2%80%A2%200612%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0363",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200363%20%5BStory%200613%20%E2%80%A2%200614%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0364",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200364%20%5BStory%200615%20%E2%80%A2%200616%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0365",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200365%20%5BStory%200617%20%E2%80%A2%200618%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0366",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200366%20%5BStory%200619%20%E2%80%A2%200620%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1341
+      },
+      {
+        "title": "Doraemon - 0367",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200367%20%5BStory%200621%20%E2%80%A2%200622%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Doraemon - 0368",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200368%20%5BStory%200623%20%E2%80%A2%200624%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1353
+      },
+      {
+        "title": "Doraemon - 0369",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200369%20%5BStory%200625%20%E2%80%A2%200626%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1355
+      },
+      {
+        "title": "Doraemon - 0370",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200370%20%5BStory%200627%20%E2%80%A2%200628%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Doraemon - 0371",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200371%20%5BStory%200629%20%E2%80%A2%200630%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1327
+      },
+      {
+        "title": "Doraemon - 0372",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200372%20%C2%A6%20TV%20Special%2050%20%5BStory%200631%20%E2%80%A2%200632%20%E2%80%A2%200633%5D%20%28EX-CS2%201280x720%29.mp4",
+        "duration_seconds": 2190
+      },
+      {
+        "title": "Doraemon - 0373",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200373%20%5BStory%200634%20%E2%80%A2%200635%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1333
+      },
+      {
+        "title": "Doraemon - 0374",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200374%20%5BStory%200636%20%E2%80%A2%200637%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0375",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200375%20%C2%A6%20TV%20Special%2051%20%5BStory%200638%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2519
+      },
+      {
+        "title": "Doraemon - 0376",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200376%20%5BStory%200639%20%E2%80%A2%200640%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1362
+      },
+      {
+        "title": "Doraemon - 0377",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200377%20%5BStory%200641%20%E2%80%A2%200642%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1362
+      },
+      {
+        "title": "Doraemon - 0378",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200378%20%5BStory%200643%20%E2%80%A2%200644%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0379",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200379%20%5BStory%200645%20%E2%80%A2%200646%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0380",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200380%20%5BStory%200647%20%E2%80%A2%200648%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0381",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200381%20%5BStory%200649%20%E2%80%A2%200650%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0382",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200382%20%5BStory%200651%20%E2%80%A2%200652%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0383",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200383%20%5BStory%200653%20%E2%80%A2%200654%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0384",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200384%20%5BStory%200655%20%E2%80%A2%200656%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0385",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200385%20%5BStory%200657%20%E2%80%A2%200658%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1332
+      },
+      {
+        "title": "Doraemon - 0386",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200386%20%5BStory%200659%20%E2%80%A2%200660%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1291
+      },
+      {
+        "title": "Doraemon - 0387",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200387%20%C2%A6%20TV%20Special%2052%20%5BStory%200661%20%E2%80%A2%200662%20%E2%80%A2%200663%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 2526
+      },
+      {
+        "title": "Doraemon - 0388",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200388%20%5BStory%200664%20%E2%80%A2%200665%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1317
+      },
+      {
+        "title": "Doraemon - 0389",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200389%20%5BStory%200666%20%E2%80%A2%200667%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1317
+      },
+      {
+        "title": "Doraemon - 0390",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200390%20%5BStory%200668%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1311
+      },
+      {
+        "title": "Doraemon - 0391",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200391%20%5BStory%200669%20%E2%80%A2%200670%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1296
+      },
+      {
+        "title": "Doraemon - 0392",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200392%20%5BStory%200671%20%E2%80%A2%200672%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1296
+      },
+      {
+        "title": "Doraemon - 0393",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200393%20%5BStory%200673%20%E2%80%A2%200674%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1296
+      },
+      {
+        "title": "Doraemon - 0395",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200395%20%5BStory%200675%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1101
+      },
+      {
+        "title": "Doraemon - 0396",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200396%20%5BStory%200676%20%E2%80%A2%200677%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1311
+      },
+      {
+        "title": "Doraemon - 0397",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200397%20%C2%A6%20TV%20Special%2053%20%5BStory%200678%20%E2%80%A2%200679%20%E2%80%A2%200680%5D%20%28NBN%201280x720%29%20.ia.mp4",
+        "duration_seconds": 2249
+      },
+      {
+        "title": "Doraemon - 0398",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200398%20%5BStory%200681%20%E2%80%A2%200682%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1349
+      },
+      {
+        "title": "Doraemon - 0399",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200399%20%5BStory%200683%20%E2%80%A2%200684%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1349
+      },
+      {
+        "title": "Doraemon - 0400",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200400%20%5BStory%200685%20%E2%80%A2%200686%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1124
+      },
+      {
+        "title": "Doraemon - 0401",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200401%20%5BStory%200687%20%E2%80%A2%200688%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1349
+      },
+      {
+        "title": "Doraemon - 0402",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200402%20%5BStory%200689%20%E2%80%A2%200690%20%E2%80%A2%200691%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1346
+      },
+      {
+        "title": "Doraemon - 0403",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200403%20%5BStory%200692%20%E2%80%A2%200693%20%E2%80%A2%200694%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1346
+      },
+      {
+        "title": "Doraemon - 0404",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200404%20%5BStory%200695%20%E2%80%A2%200696%20%E2%80%A2%200697%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1346
+      },
+      {
+        "title": "Doraemon - 0405",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200405%20%5BStory%200698%20%E2%80%A2%200699%20%E2%80%A2%200700%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1346
+      },
+      {
+        "title": "Doraemon - 0406",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200406%20%5BStory%200701%20%E2%80%A2%200702%20%E2%80%A2%200703%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1346
+      },
+      {
+        "title": "Doraemon - 0407",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200407%20%5BStory%200704%20%E2%80%A2%200705%20%E2%80%A2%200706%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1346
+      },
+      {
+        "title": "Doraemon - 0408",
+        "url": "https://archive.org/download/2005_20260923/Doraemon%20%282005%29%20-%20Broadcast%200408%20%5BStory%200707%20%E2%80%A2%200708%20%E2%80%A2%200709%5D%20%28EX-CS1%201280x720%29.ia.mp4",
+        "duration_seconds": 1338
+      }
+    ]
+  },
+  {
+    "id": "doraemon-movies-01-25-1980-2004-dvd-iso",
+    "series": "Doraemon",
+    "title": "Tập dài",
+    "title_pattern": "^\\d+ (?:\\d{4}) DVD9? (?:Doraemon )?(.+)$",
+    "episodes": [
+      {
+        "title": "Doraemon - Nobita's Dinosaur",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/01%201980%20DVD%20Doraemon%20Nobita%27s%20Dinosaur3.mp4",
+        "duration_seconds": 5579
+      },
+      {
+        "title": "Doraemon - The Records of Nobita, Spaceblazer",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/02%201981%20DVD%20Doraemon%20The%20Records%20of%20Nobita%2C%20Spaceblazer3.mp4",
+        "duration_seconds": 5463
+      },
+      {
+        "title": "Doraemon - Nobita and the Haunts of Evil",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/03%201982%20DVD%20Doraemon%20Nobita%20and%20the%20Haunts%20of%20Evil3.mp4",
+        "duration_seconds": 5530
+      },
+      {
+        "title": "Doraemon - Nobita and the Castle of the Undersea Devil",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/04%201983%20DVD%20Doraemon%20Nobita%20and%20the%20Castle%20of%20the%20Undersea%20Devil3.mp4",
+        "duration_seconds": 5736
+      },
+      {
+        "title": "Doraemon - Nobita's Great Adventure into the Underworld",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/05%201984%20DVD%20Nobita%27s%20Great%20Adventure%20into%20the%20Underworld3.mp4",
+        "duration_seconds": 5870
+      },
+      {
+        "title": "Doraemon - Nobita's Little Star Wars",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/06%201985%20DVD%20Nobita%27s%20Little%20Star%20Wars3.mp4",
+        "duration_seconds": 5861
+      },
+      {
+        "title": "Doraemon - Nobita and the Steel Troops",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/07%201986%20DVD%20Nobita%20and%20the%20Steel%20Troops3.mp4",
+        "duration_seconds": 5885
+      },
+      {
+        "title": "Doraemon - Nobita and the Knights on Dinosaurs",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/08%201987%20DVD%20Nobita%20and%20the%20Knights%20on%20Dinosaurs3.mp4",
+        "duration_seconds": 5485
+      },
+      {
+        "title": "Doraemon - The Record of Nobita's Parallel Visit to the West",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/09%201988%20DVD%20The%20Record%20of%20Nobita%27s%20Parallel%20Visit%20to%20the%20West3.mp4",
+        "duration_seconds": 5481
+      },
+      {
+        "title": "Doraemon - Nobita and the Birth of Japan",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/10%201989%20DVD%20Nobita%20and%20the%20Birth%20of%20Japan3.mp4",
+        "duration_seconds": 6057
+      },
+      {
+        "title": "Doraemon - Nobita and the Animal Planet",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/11%201990%20DVD%20Nobita%20and%20the%20Animal%20Planet3.mp4",
+        "duration_seconds": 6038
+      },
+      {
+        "title": "Doraemon - Nobita and the Kingdom of Clouds",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/13%201992%20DVD%20Nobita%20and%20the%20Kingdom%20of%20Clouds3.mp4",
+        "duration_seconds": 5883
+      },
+      {
+        "title": "Doraemon - Nobita and the Tin Labyrinth",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/14%201993%20DVD%20Nobita%20and%20the%20Tin%20Labyrinth3.mp4",
+        "duration_seconds": 6044
+      },
+      {
+        "title": "Doraemon - Nobita's Three Visionary Swordsmen",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/15%201994%20DVD%20Nobita%27s%20Three%20Visionary%20Swordsmen3.mp4",
+        "duration_seconds": 5976
+      },
+      {
+        "title": "Doraemon - Nobita's Diary of the Creation of the World",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/16%201995%20DVD%20Nobita%27s%20Diary%20of%20the%20Creation%20of%20the%20World3.mp4",
+        "duration_seconds": 5916
+      },
+      {
+        "title": "Doraemon - Nobita and the Galaxy Super-express",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/17%201996%20DVD%20Nobita%20and%20the%20Galaxy%20Super-express3.mp4",
+        "duration_seconds": 5871
+      },
+      {
+        "title": "Doraemon - Nobita and the Spiral City",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/18%201997%20DVD%20Nobita%20and%20the%20Spiral%20City3.mp4",
+        "duration_seconds": 5978
+      },
+      {
+        "title": "Doraemon - Nobita's Great Adventure in the South Seas",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/19%201998%20DVD%20Nobita%27s%20Great%20Adventure%20in%20the%20South%20Seas3.mp4",
+        "duration_seconds": 5509
+      },
+      {
+        "title": "Doraemon - Nobita Drifts in the Universe",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/20%201999%20DVD%20Nobita%20Drifts%20in%20the%20Universe3.mp4",
+        "duration_seconds": 5631
+      },
+      {
+        "title": "Doraemon - Nobita and the Legend of the Sun King",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/21%202000%20DVD%20Nobita%20and%20the%20Legend%20of%20the%20Sun%20King3.mp4",
+        "duration_seconds": 5529
+      },
+      {
+        "title": "Doraemon - Nobita and the Winged Braves",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/22%202001%20DVD%20Nobita%20and%20the%20Winged%20Braves3.mp4",
+        "duration_seconds": 5515
+      },
+      {
+        "title": "Doraemon - Nobita in the Robot Kingdom",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/23%202002%20DVD%20Nobita%20in%20the%20Robot%20Kingdom3.mp4",
+        "duration_seconds": 4870
+      },
+      {
+        "title": "Doraemon - Nobita and the Windmasters",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/24%202003%20DVD%20Nobita%20and%20the%20Windmasters4.mp4",
+        "duration_seconds": 5070
+      },
+      {
+        "title": "Doraemon - Nobita in the Wan-Nyan Spacetime Odyssey",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/25%202004%20DVD%20Nobita%20in%20the%20Wan-Nyan%20Spacetime%20Odyssey5.mp4",
+        "duration_seconds": 5389
+      },
+      {
+        "title": "Doraemon - Nobita's Treasure Island",
+        "url": "https://archive.org/download/doraemon-movies-01-25-1980-2004-dvd-iso/38%202018%20DVD9%20Doraemon%20Nobita%27s%20Treasure%20Island7.mp4",
+        "duration_seconds": 5651
       }
     ]
   }

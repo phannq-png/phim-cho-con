@@ -160,6 +160,7 @@ function createCard(collection) {
   const labels = getLabels(collection);
   const lastNumber = parseInt(labels.at(-1), 10);
 
+  form.dataset.series = collection.series;
   form.querySelector(".title").textContent = collection.title;
   form.querySelector(".total").textContent = `/ ${lastNumber}`;
 
@@ -248,6 +249,32 @@ function createCard(collection) {
   return form;
 }
 
+function showSeries(series) {
+  document.querySelectorAll("#series button").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.textContent === series));
+  });
+  document.querySelectorAll(".collection").forEach((card) => {
+    card.hidden = card.dataset.series !== series;
+  });
+}
+
+function createSeriesButtons(collections) {
+  const names = [...new Set(collections.map((collection) => collection.series))];
+  const buttons = names.map((name) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = name;
+    button.addEventListener("click", () => {
+      localStorage.setItem("series", name);
+      showSeries(name);
+    });
+    return button;
+  });
+  document.querySelector("#series").append(...buttons);
+  const saved = localStorage.getItem("series");
+  showSeries(names.includes(saved) ? saved : names[0]);
+}
+
 function startCast() {
   return new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error("SDK timeout")), SDK_TIMEOUT_MS);
@@ -290,6 +317,7 @@ try {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const collections = await response.json();
   document.querySelector("#collections").append(...collections.map(createCard));
+  createSeriesButtons(collections);
   try {
     await startCast();
     connectPlayer();
