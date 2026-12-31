@@ -154,7 +154,20 @@ button:disabled {
   font-size: 1.5rem;
 }
 
-:is(button, .number):focus-visible {
+.open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 4.5rem;
+  border-radius: 0.75rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+:is(button, .number, .open):focus-visible {
   outline: 3px solid var(--text);
   outline-offset: 3px;
 }

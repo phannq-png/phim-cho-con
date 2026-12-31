@@ -250,6 +250,33 @@ function createCard(collection) {
   return form;
 }
 
+// YouTube videos cannot be cast from this page, so the button opens the YouTube app instead
+function createPlaylistCard(playlist) {
+  const card = document.createElement("section");
+  card.className = "collection";
+  card.dataset.series = playlist.series;
+  const title = document.createElement("h2");
+  title.className = "title";
+  title.textContent = playlist.title;
+  const hint = document.createElement("p");
+  hint.className = "summary";
+  hint.textContent = "Mở YouTube, chọn video rồi bấm biểu tượng cast để chiếu lên TV. Dừng cũng trong YouTube.";
+  const link = document.createElement("a");
+  link.className = "open";
+  link.href = `https://www.youtube.com/playlist?list=${encodeURIComponent(playlist.id)}`;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = "Mở YouTube";
+  card.append(title, hint, link);
+  return card;
+}
+
+async function fetchJson(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.json();
+}
+
 function showSeries(series) {
   document.querySelectorAll("#series button").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.textContent === series));
@@ -326,11 +353,13 @@ stopButton.addEventListener("click", async () => {
 });
 
 try {
-  const response = await fetch("collections.json");
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const collections = await response.json();
-  document.querySelector("#collections").append(...collections.map(createCard));
-  createSeriesButtons(collections);
+  const [collections, playlists] = await Promise.all(
+    ["collections.json", "playlists.json"].map(fetchJson),
+  );
+  document
+    .querySelector("#collections")
+    .append(...collections.map(createCard), ...playlists.map(createPlaylistCard));
+  createSeriesButtons([...collections, ...playlists]);
   try {
     await startCast();
     connectPlayer();
