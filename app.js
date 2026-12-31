@@ -1,0 +1,261 @@
+import { formatDuration, nextEpisode, parseEpisode, selectEpisodes } from "./episodes.js";
+
+const SDK_URL = "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1";
+const SDK_TIMEOUT_MS = 15000;
+// Chromecast downloads the whole MP4 index (several MB) before playback starts
+const LOAD_TIMEOUT_MS = 60000;
+const POLL_MS = 250;
+const STATUS_REQUEST_MS = 2000;
+
+const messageElement = document.querySelector("#message");
+const stopButton = document.querySelector("#stop");
+
+let castContext = null;
+let player = null;
+let busy = false;
+
+function showMessage(text) {
+  messageElement.textContent = text;
+}
+
+function refreshButtons() {
+  const ready = castContext !== null && !busy;
+  document.querySelectorAll(".play").forEach((button) => (button.disabled = !ready));
+  stopButton.disabled = !castContext?.getCurrentSession();
+}
+
+// --- Progress, remembered on this phone only ---
+
+function loadProgress(collection) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(`progress:${collection.id}`));
+    const next = parseEpisode(String(saved.next), collection.episodes.length) ?? 1;
+    return { next, count: [1, 2, 3].includes(saved.count) ? saved.count : 1 };
+  } catch {
+    return { next: 1, count: 1 };
+  }
+}
+
+function saveProgress(collection, progress) {
+  localStorage.setItem(`progress:${collection.id}`, JSON.stringify(progress));
+}
+
+// --- Casting ---
+
+function buildQueue(episodes) {
+  return episodes.map((episode) => {
+    const media = new chrome.cast.media.MediaInfo(episode.url, "video/mp4");
+    media.streamType = chrome.cast.media.StreamType.BUFFERED;
+    media.metadata = new chrome.cast.media.GenericMediaMetadata();
+    media.metadata.title = episode.title;
+    return new chrome.cast.media.QueueItem(media);
+  });
+}
+
+// The whole queue is sent at once, so the TV moves on by itself while the phone is locked
+function loadQueue(session, episodes) {
+  const request = new chrome.cast.media.QueueLoadRequest(buildQueue(episodes));
+  return new Promise((resolve, reject) => {
+    session.getSessionObj().queueLoad(request, resolve, reject);
+  });
+}
+
+// The TV reports IDLE while loading, which makes the SDK drop the media object returned by
+// queueLoad and create another one later. So always read the session's current object, and
+// request the status regularly to make the SDK notice it.
+async function waitUntilPlaying(session, loadedMedia) {
+  const { PlayerState } = chrome.cast.media;
+  const deadline = Date.now() + LOAD_TIMEOUT_MS;
+  let nextRequest = Date.now() + STATUS_REQUEST_MS;
+  while (Date.now() < deadline) {
+    if (session.getSessionState() === cast.framework.SessionState.SESSION_ENDED) {
+      throw new Error("CANCELLED");
+    }
+    const current = session.getMediaSession();
+    // Compare ids so a previous video that is still playing is not mistaken for this one
+    const media = current?.mediaSessionId === loadedMedia.mediaSessionId ? current : loadedMedia;
+    if (media.playerState === PlayerState.PLAYING) return;
+    if (media.playerState === PlayerState.IDLE && media.idleReason) {
+      throw new Error(media.idleReason);
+    }
+    if (Date.now() >= nextRequest) {
+      nextRequest = Date.now() + STATUS_REQUEST_MS;
+      loadedMedia.getStatus(null, () => {}, () => {});
+    }
+    await new Promise((resolve) => setTimeout(resolve, POLL_MS));
+  }
+  throw new Error("LOAD_TIMEOUT");
+}
+
+function describeError(error) {
+  const code = error?.code ?? error?.message ?? error;
+  switch (code) {
+    case "cancel":
+      return "Chưa chọn TV.";
+    case "receiver_unavailable":
+      return "Không thấy TV. Kiểm tra TV đã bật và điện thoại cùng Wi-Fi.";
+    case "session_error":
+      return "Chưa nối được với TV. Chờ vài giây rồi bấm Phát lại.";
+    case "CANCELLED":
+    case "INTERRUPTED":
+      return "Đã dừng.";
+    case "LOAD_TIMEOUT":
+      return "Phim tải lâu quá. Chờ thêm chút, nếu chưa lên thì bấm Phát lại.";
+    default:
+      return `Không phát được, thử bấm lại nhé. (${code})`;
+  }
+}
+
+async function play(episodes) {
+  if (!castContext.getCurrentSession()) {
+    showMessage("Chọn TV để phát…");
+    await castContext.requestSession();
+  }
+  showMessage(`Đang tải ${episodes[0].title}… có thể mất tới 1 phút`);
+  const session = castContext.getCurrentSession();
+  await waitUntilPlaying(session, await loadQueue(session, episodes));
+}
+
+function showPlayerState() {
+  refreshButtons();
+  if (busy) return;
+  const title = player.mediaInfo?.metadata?.title;
+  if (!player.isConnected) {
+    showMessage("Sẵn sàng");
+  } else if (player.playerState === chrome.cast.media.PlayerState.PAUSED) {
+    showMessage(`Đang tạm dừng: ${title}`);
+  } else if (player.isMediaLoaded && title) {
+    showMessage(`Đang phát: ${title}`);
+  } else {
+    showMessage("TV đã kết nối, chưa phát gì");
+  }
+}
+
+// --- Page ---
+
+function createCard(collection) {
+  const template = document.querySelector("#collection-template");
+  const form = template.content.firstElementChild.cloneNode(true);
+  const numberInput = form.querySelector(".number");
+  const summary = form.querySelector(".summary");
+  const total = collection.episodes.length;
+
+  form.querySelector(".title").textContent = collection.title;
+  form.querySelector(".total").textContent = `/ ${total}`;
+
+  const getCount = () => Number(form.elements.count.value);
+
+  function refresh() {
+    const start = parseEpisode(numberInput.value, total);
+    numberInput.setAttribute("aria-invalid", String(start === null));
+    summary.classList.toggle("error", start === null);
+    if (start === null) {
+      summary.textContent = `Nhập số tập từ 1 đến ${total}`;
+      return;
+    }
+    const episodes = selectEpisodes(collection.episodes, start, getCount());
+    const names =
+      episodes.length === 1
+        ? episodes[0].title
+        : `${episodes[0].title} → ${episodes.at(-1).title} (${episodes.length} tập)`;
+    summary.textContent = [names, formatDuration(episodes)].filter(Boolean).join(" · ");
+  }
+
+  function showProgress({ next, count }) {
+    numberInput.value = next;
+    form.elements.count.value = String(count);
+    refresh();
+  }
+
+  numberInput.addEventListener("focus", () => numberInput.select());
+  numberInput.addEventListener("input", refresh);
+  form.querySelector(".counts").addEventListener("change", () => {
+    saveProgress(collection, { ...loadProgress(collection), count: getCount() });
+    refresh();
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const start = parseEpisode(numberInput.value, total);
+    if (busy || !castContext) return;
+    if (start === null) {
+      numberInput.focus();
+      return;
+    }
+    const count = getCount();
+    numberInput.blur();
+    busy = true;
+    refreshButtons();
+    try {
+      await play(selectEpisodes(collection.episodes, start, count));
+      const progress = { next: nextEpisode(total, start, count), count };
+      saveProgress(collection, progress);
+      showProgress(progress);
+      busy = false;
+      showPlayerState();
+    } catch (error) {
+      console.error("Cast failed", error);
+      showMessage(describeError(error));
+    } finally {
+      busy = false;
+      refreshButtons();
+    }
+  });
+
+  showProgress(loadProgress(collection));
+  return form;
+}
+
+function startCast() {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error("SDK timeout")), SDK_TIMEOUT_MS);
+    window.__onGCastApiAvailable = (available) => {
+      clearTimeout(timer);
+      if (available) resolve();
+      else reject(new Error("Cast is not supported"));
+    };
+    const script = document.createElement("script");
+    script.src = SDK_URL;
+    script.onerror = () => reject(new Error("SDK failed to load"));
+    document.head.append(script);
+  });
+}
+
+function connectPlayer() {
+  castContext = cast.framework.CastContext.getInstance();
+  castContext.setOptions({
+    receiverApplicationId: chrome.cast.media.DEFAULT_MEDIA_RECEIVER_APP_ID,
+    // Reopening the page reconnects, so Stop keeps working
+    autoJoinPolicy: chrome.cast.AutoJoinPolicy.ORIGIN_SCOPED,
+  });
+  player = new cast.framework.RemotePlayer();
+  const controller = new cast.framework.RemotePlayerController(player);
+  controller.addEventListener(
+    cast.framework.RemotePlayerEventType.ANY_CHANGE,
+    ({ field }) => field !== "currentTime" && showPlayerState(),
+  );
+  castContext.addEventListener(
+    cast.framework.CastContextEventType.SESSION_STATE_CHANGED,
+    showPlayerState,
+  );
+  showPlayerState();
+}
+
+stopButton.addEventListener("click", () => castContext?.getCurrentSession()?.endSession(true));
+
+try {
+  const response = await fetch("collections.json");
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const collections = await response.json();
+  document.querySelector("#collections").append(...collections.map(createCard));
+  try {
+    await startCast();
+    connectPlayer();
+  } catch (error) {
+    console.error(error);
+    showMessage("Trình duyệt này không chiếu lên TV được. Hãy mở bằng Chrome trên Android.");
+  }
+} catch (error) {
+  console.error(error);
+  showMessage("Không tải được danh sách phim. Kiểm tra mạng rồi mở lại trang.");
+}

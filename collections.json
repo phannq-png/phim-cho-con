@@ -1,0 +1,53 @@
+[
+  {
+    "id": "anpanman-films",
+    "title": "Anpanman",
+    "episodes": [
+      {
+        "title": "Anpanman - Film 1989",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%201989.mp4",
+        "duration_seconds": 4499
+      },
+      {
+        "title": "Anpanman - Film 1991",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%201991.mp4",
+        "duration_seconds": 2397
+      },
+      {
+        "title": "Anpanman - Film 1993",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%201993.mp4",
+        "duration_seconds": 3500
+      },
+      {
+        "title": "Anpanman - Film 1999",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%201999.mp4",
+        "duration_seconds": 3365
+      },
+      {
+        "title": "Anpanman - Film 2006",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%202006.mp4",
+        "duration_seconds": 3091
+      },
+      {
+        "title": "Anpanman - Film 2008",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%202008.mp4",
+        "duration_seconds": 3115
+      },
+      {
+        "title": "Anpanman - Film 2013",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%202013.mp4",
+        "duration_seconds": 2785
+      },
+      {
+        "title": "Anpanman - Film 2021",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%202021.mp4",
+        "duration_seconds": 3765
+      },
+      {
+        "title": "Anpanman - Film 2022",
+        "url": "https://archive.org/download/anpanman-films/Anpanman%20-%20Film%202022.mp4",
+        "duration_seconds": 3709
+      }
+    ]
+  }
+]
