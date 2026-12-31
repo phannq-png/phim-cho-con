@@ -200,6 +200,7 @@ function createCard(collection, filmNames) {
   const numberInput = form.querySelector(".start");
   const countInput = form.querySelector(".count");
   const stepButtons = form.querySelectorAll(".step");
+  const startButtons = form.querySelectorAll(".start-step");
   const summary = form.querySelector(".summary");
   const total = collection.episodes.length;
   const limit = maxCount(collection);
@@ -226,6 +227,9 @@ function createCard(collection, filmNames) {
     stepButtons.forEach((button) => {
       button.disabled = count === (button.dataset.step === "1" ? limit : 1);
     });
+    startButtons.forEach((button) => {
+      button.disabled = start === (button.dataset.step === "1" ? total : 1);
+    });
     if (start === null || count === null) {
       summary.textContent =
         start === null ? describeInvalidStart() : `Mỗi lần phát từ 1 đến ${limit} tập`;
@@ -248,6 +252,16 @@ function createCard(collection, filmNames) {
 
   numberInput.addEventListener("focus", () => numberInput.select());
   numberInput.addEventListener("input", refresh);
+  // Steps through the list, so missing episodes are skipped and 140a is followed by 140b
+  startButtons.forEach((button) =>
+    button.addEventListener("click", () => {
+      const start = findEpisode(numberInput.value, labels);
+      const position =
+        start === null ? loadProgress(collection).next : start + Number(button.dataset.step);
+      numberInput.value = labels[Math.min(total, Math.max(1, position)) - 1];
+      refresh();
+    }),
+  );
   function countChanged() {
     const count = getCount();
     if (count !== null) saveProgress(collection, { ...loadProgress(collection), count });

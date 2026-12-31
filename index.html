@@ -22,11 +22,13 @@
   <template id="collection-template">
     <form class="collection" novalidate>
       <h2 class="title"></h2>
-      <label class="episode">
-        Từ tập
-        <input class="number start" type="text" inputmode="numeric" maxlength="4" autocomplete="off">
+      <div class="episode">
+        <span>Từ tập</span>
+        <button class="start-step" type="button" data-step="-1" aria-label="Tập trước">−</button>
+        <input class="number start" type="text" inputmode="numeric" maxlength="4" autocomplete="off" aria-label="Từ tập">
+        <button class="start-step" type="button" data-step="1" aria-label="Tập sau">+</button>
         <span class="total"></span>
-      </label>
+      </div>
       <div class="count-row">
         <span>Phát</span>
         <button class="step" type="button" data-step="-1" aria-label="Bớt một tập">−</button>
