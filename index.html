@@ -23,15 +23,16 @@
       <h2 class="title"></h2>
       <label class="episode">
         Từ tập
-        <input class="number" type="text" inputmode="numeric" maxlength="4" autocomplete="off">
+        <input class="number start" type="text" inputmode="numeric" maxlength="4" autocomplete="off">
         <span class="total"></span>
       </label>
-      <fieldset class="counts">
-        <legend>Số tập phát liền</legend>
-        <label><input type="radio" name="count" value="1"><span>1</span></label>
-        <label><input type="radio" name="count" value="2"><span>2</span></label>
-        <label><input type="radio" name="count" value="3"><span>3</span></label>
-      </fieldset>
+      <div class="count-row">
+        <span>Phát</span>
+        <button class="step" type="button" data-step="-1" aria-label="Bớt một tập">−</button>
+        <input class="number count" type="text" inputmode="numeric" maxlength="2" autocomplete="off" aria-label="Số tập phát liền">
+        <button class="step" type="button" data-step="1" aria-label="Thêm một tập">+</button>
+        <span>tập</span>
+      </div>
       <p class="summary"></p>
       <button class="play" type="submit" disabled>▶ Phát</button>
     </form>

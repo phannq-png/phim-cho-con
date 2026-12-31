@@ -5,6 +5,7 @@ const SDK_TIMEOUT_MS = 15000;
 // Chromecast downloads the whole MP4 index (several MB) before playback starts
 const LOAD_TIMEOUT_MS = 60000;
 const POLL_MS = 250;
+const MAX_COUNT = 20;
 const STATUS_REQUEST_MS = 2000;
 
 const messageElement = document.querySelector("#message");
@@ -26,11 +27,15 @@ function refreshButtons() {
 
 // --- Progress, remembered on this phone only ---
 
+function maxCount(collection) {
+  return Math.min(MAX_COUNT, collection.episodes.length);
+}
+
 function loadProgress(collection) {
   try {
     const saved = JSON.parse(localStorage.getItem(`progress:${collection.id}`));
     const next = parseEpisode(String(saved.next), collection.episodes.length) ?? 1;
-    return { next, count: [1, 2, 3].includes(saved.count) ? saved.count : 1 };
+    return { next, count: parseEpisode(String(saved.count), maxCount(collection)) ?? 1 };
   } catch {
     return { next: 1, count: 1 };
   }
@@ -136,24 +141,33 @@ function showPlayerState() {
 function createCard(collection) {
   const template = document.querySelector("#collection-template");
   const form = template.content.firstElementChild.cloneNode(true);
-  const numberInput = form.querySelector(".number");
+  const numberInput = form.querySelector(".start");
+  const countInput = form.querySelector(".count");
+  const stepButtons = form.querySelectorAll(".step");
   const summary = form.querySelector(".summary");
   const total = collection.episodes.length;
+  const limit = maxCount(collection);
 
   form.querySelector(".title").textContent = collection.title;
   form.querySelector(".total").textContent = `/ ${total}`;
 
-  const getCount = () => Number(form.elements.count.value);
+  const getCount = () => parseEpisode(countInput.value, limit);
 
   function refresh() {
     const start = parseEpisode(numberInput.value, total);
+    const count = getCount();
     numberInput.setAttribute("aria-invalid", String(start === null));
-    summary.classList.toggle("error", start === null);
-    if (start === null) {
-      summary.textContent = `Nhập số tập từ 1 đến ${total}`;
+    countInput.setAttribute("aria-invalid", String(count === null));
+    summary.classList.toggle("error", start === null || count === null);
+    stepButtons.forEach((button) => {
+      button.disabled = count === (button.dataset.step === "1" ? limit : 1);
+    });
+    if (start === null || count === null) {
+      summary.textContent =
+        start === null ? `Nhập số tập từ 1 đến ${total}` : `Mỗi lần phát từ 1 đến ${limit} tập`;
       return;
     }
-    const episodes = selectEpisodes(collection.episodes, start, getCount());
+    const episodes = selectEpisodes(collection.episodes, start, count);
     const names =
       episodes.length === 1
         ? episodes[0].title
@@ -163,27 +177,38 @@ function createCard(collection) {
 
   function showProgress({ next, count }) {
     numberInput.value = next;
-    form.elements.count.value = String(count);
+    countInput.value = count;
     refresh();
   }
 
   numberInput.addEventListener("focus", () => numberInput.select());
   numberInput.addEventListener("input", refresh);
-  form.querySelector(".counts").addEventListener("change", () => {
-    saveProgress(collection, { ...loadProgress(collection), count: getCount() });
+  function countChanged() {
+    const count = getCount();
+    if (count !== null) saveProgress(collection, { ...loadProgress(collection), count });
     refresh();
-  });
+  }
+
+  countInput.addEventListener("focus", () => countInput.select());
+  countInput.addEventListener("input", countChanged);
+  stepButtons.forEach((button) =>
+    button.addEventListener("click", () => {
+      const count = (getCount() ?? 1) + Number(button.dataset.step);
+      countInput.value = Math.min(limit, Math.max(1, count));
+      countChanged();
+    }),
+  );
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const start = parseEpisode(numberInput.value, total);
     if (busy || !castContext) return;
-    if (start === null) {
-      numberInput.focus();
+    const count = getCount();
+    if (start === null || count === null) {
+      (start === null ? numberInput : countInput).focus();
       return;
     }
-    const count = getCount();
-    numberInput.blur();
+    document.activeElement?.blur();
     busy = true;
     refreshButtons();
     try {
