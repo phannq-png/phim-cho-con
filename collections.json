@@ -7006,5 +7006,2195 @@
         "duration_seconds": 5651
       }
     ]
+  },
+  {
+    "id": "pokemon-2019",
+    "series": "Pokemon",
+    "title": "Tập ngắn (2019)",
+    "title_pattern": "^(\\d+)$",
+    "episodes": [
+      {
+        "title": "Pokemon - 01",
+        "url": "https://archive.org/download/pokemon-2019/01.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 02",
+        "url": "https://archive.org/download/pokemon-2019/02.mp4",
+        "duration_seconds": 1471
+      },
+      {
+        "title": "Pokemon - 03",
+        "url": "https://archive.org/download/pokemon-2019/03.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 04",
+        "url": "https://archive.org/download/pokemon-2019/04.mp4",
+        "duration_seconds": 1419
+      },
+      {
+        "title": "Pokemon - 05",
+        "url": "https://archive.org/download/pokemon-2019/05.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 06",
+        "url": "https://archive.org/download/pokemon-2019/06.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 07",
+        "url": "https://archive.org/download/pokemon-2019/07.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 08",
+        "url": "https://archive.org/download/pokemon-2019/08.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 09",
+        "url": "https://archive.org/download/pokemon-2019/09.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 10",
+        "url": "https://archive.org/download/pokemon-2019/10.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 11",
+        "url": "https://archive.org/download/pokemon-2019/11.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 12",
+        "url": "https://archive.org/download/pokemon-2019/12.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 13",
+        "url": "https://archive.org/download/pokemon-2019/13.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 14",
+        "url": "https://archive.org/download/pokemon-2019/14.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 15",
+        "url": "https://archive.org/download/pokemon-2019/15.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 16",
+        "url": "https://archive.org/download/pokemon-2019/16.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 17",
+        "url": "https://archive.org/download/pokemon-2019/17.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 18",
+        "url": "https://archive.org/download/pokemon-2019/18.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 19",
+        "url": "https://archive.org/download/pokemon-2019/19.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 20",
+        "url": "https://archive.org/download/pokemon-2019/20.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 21",
+        "url": "https://archive.org/download/pokemon-2019/21.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 22",
+        "url": "https://archive.org/download/pokemon-2019/22.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 23",
+        "url": "https://archive.org/download/pokemon-2019/23.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 24",
+        "url": "https://archive.org/download/pokemon-2019/24.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 25",
+        "url": "https://archive.org/download/pokemon-2019/25.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 26",
+        "url": "https://archive.org/download/pokemon-2019/26.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 27",
+        "url": "https://archive.org/download/pokemon-2019/27.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 28",
+        "url": "https://archive.org/download/pokemon-2019/28.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 29",
+        "url": "https://archive.org/download/pokemon-2019/29.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 30",
+        "url": "https://archive.org/download/pokemon-2019/30.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 31",
+        "url": "https://archive.org/download/pokemon-2019/31.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 32",
+        "url": "https://archive.org/download/pokemon-2019/32.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 33",
+        "url": "https://archive.org/download/pokemon-2019/33.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 34",
+        "url": "https://archive.org/download/pokemon-2019/34.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 35",
+        "url": "https://archive.org/download/pokemon-2019/35.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 36",
+        "url": "https://archive.org/download/pokemon-2019/36.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 37",
+        "url": "https://archive.org/download/pokemon-2019/37.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 38",
+        "url": "https://archive.org/download/pokemon-2019/38.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 39",
+        "url": "https://archive.org/download/pokemon-2019/39.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 40",
+        "url": "https://archive.org/download/pokemon-2019/40.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 41",
+        "url": "https://archive.org/download/pokemon-2019/41.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 42",
+        "url": "https://archive.org/download/pokemon-2019/42.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 43",
+        "url": "https://archive.org/download/pokemon-2019/43.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 44",
+        "url": "https://archive.org/download/pokemon-2019/44.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 45",
+        "url": "https://archive.org/download/pokemon-2019/45.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 46",
+        "url": "https://archive.org/download/pokemon-2019/46.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 47",
+        "url": "https://archive.org/download/pokemon-2019/47.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 48",
+        "url": "https://archive.org/download/pokemon-2019/48.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 49",
+        "url": "https://archive.org/download/pokemon-2019/49.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 50",
+        "url": "https://archive.org/download/pokemon-2019/50.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 51",
+        "url": "https://archive.org/download/pokemon-2019/51.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 52",
+        "url": "https://archive.org/download/pokemon-2019/52.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 53",
+        "url": "https://archive.org/download/pokemon-2019/53.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 54",
+        "url": "https://archive.org/download/pokemon-2019/54.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 55",
+        "url": "https://archive.org/download/pokemon-2019/55.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 56",
+        "url": "https://archive.org/download/pokemon-2019/56.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 57",
+        "url": "https://archive.org/download/pokemon-2019/57.mp4",
+        "duration_seconds": 1419
+      },
+      {
+        "title": "Pokemon - 58",
+        "url": "https://archive.org/download/pokemon-2019/58.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 59",
+        "url": "https://archive.org/download/pokemon-2019/59.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 60",
+        "url": "https://archive.org/download/pokemon-2019/60.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 61",
+        "url": "https://archive.org/download/pokemon-2019/61.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 62",
+        "url": "https://archive.org/download/pokemon-2019/62.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 63",
+        "url": "https://archive.org/download/pokemon-2019/63.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 64",
+        "url": "https://archive.org/download/pokemon-2019/64.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 65",
+        "url": "https://archive.org/download/pokemon-2019/65.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 66",
+        "url": "https://archive.org/download/pokemon-2019/66.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 67",
+        "url": "https://archive.org/download/pokemon-2019/67.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 68",
+        "url": "https://archive.org/download/pokemon-2019/68.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 69",
+        "url": "https://archive.org/download/pokemon-2019/69.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 70",
+        "url": "https://archive.org/download/pokemon-2019/70.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 71",
+        "url": "https://archive.org/download/pokemon-2019/71.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 72",
+        "url": "https://archive.org/download/pokemon-2019/72.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 73",
+        "url": "https://archive.org/download/pokemon-2019/73.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 74",
+        "url": "https://archive.org/download/pokemon-2019/74.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 75",
+        "url": "https://archive.org/download/pokemon-2019/75.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 76",
+        "url": "https://archive.org/download/pokemon-2019/76.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 77",
+        "url": "https://archive.org/download/pokemon-2019/77.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 78",
+        "url": "https://archive.org/download/pokemon-2019/78.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 79",
+        "url": "https://archive.org/download/pokemon-2019/79.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 80",
+        "url": "https://archive.org/download/pokemon-2019/80.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 81",
+        "url": "https://archive.org/download/pokemon-2019/81.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 82",
+        "url": "https://archive.org/download/pokemon-2019/82.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 83",
+        "url": "https://archive.org/download/pokemon-2019/83.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 84",
+        "url": "https://archive.org/download/pokemon-2019/84.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 85",
+        "url": "https://archive.org/download/pokemon-2019/85.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 86",
+        "url": "https://archive.org/download/pokemon-2019/86.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 87",
+        "url": "https://archive.org/download/pokemon-2019/87.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 88",
+        "url": "https://archive.org/download/pokemon-2019/88.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 89",
+        "url": "https://archive.org/download/pokemon-2019/89.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 90",
+        "url": "https://archive.org/download/pokemon-2019/90.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 91",
+        "url": "https://archive.org/download/pokemon-2019/91.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 92",
+        "url": "https://archive.org/download/pokemon-2019/92.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 93",
+        "url": "https://archive.org/download/pokemon-2019/93.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 94",
+        "url": "https://archive.org/download/pokemon-2019/94.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 95",
+        "url": "https://archive.org/download/pokemon-2019/95.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 96",
+        "url": "https://archive.org/download/pokemon-2019/96.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 97",
+        "url": "https://archive.org/download/pokemon-2019/97.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 98",
+        "url": "https://archive.org/download/pokemon-2019/98.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 99",
+        "url": "https://archive.org/download/pokemon-2019/99.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 100",
+        "url": "https://archive.org/download/pokemon-2019/100.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 101",
+        "url": "https://archive.org/download/pokemon-2019/101.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 102",
+        "url": "https://archive.org/download/pokemon-2019/102.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 103",
+        "url": "https://archive.org/download/pokemon-2019/103.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 104",
+        "url": "https://archive.org/download/pokemon-2019/104.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 105",
+        "url": "https://archive.org/download/pokemon-2019/105.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 106",
+        "url": "https://archive.org/download/pokemon-2019/106.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 107",
+        "url": "https://archive.org/download/pokemon-2019/107.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 108",
+        "url": "https://archive.org/download/pokemon-2019/108.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 109",
+        "url": "https://archive.org/download/pokemon-2019/109.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 110",
+        "url": "https://archive.org/download/pokemon-2019/110.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 111",
+        "url": "https://archive.org/download/pokemon-2019/111.mp4",
+        "duration_seconds": 1471
+      },
+      {
+        "title": "Pokemon - 112",
+        "url": "https://archive.org/download/pokemon-2019/112.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 113",
+        "url": "https://archive.org/download/pokemon-2019/113.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 114",
+        "url": "https://archive.org/download/pokemon-2019/114.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 115",
+        "url": "https://archive.org/download/pokemon-2019/115.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 116",
+        "url": "https://archive.org/download/pokemon-2019/116.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 117",
+        "url": "https://archive.org/download/pokemon-2019/117.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 118",
+        "url": "https://archive.org/download/pokemon-2019/118.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 119",
+        "url": "https://archive.org/download/pokemon-2019/119.mp4",
+        "duration_seconds": 1470
+      },
+      {
+        "title": "Pokemon - 120",
+        "url": "https://archive.org/download/pokemon-2019/120.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 121",
+        "url": "https://archive.org/download/pokemon-2019/121.mp4",
+        "duration_seconds": 1470
+      },
+      {
+        "title": "Pokemon - 122",
+        "url": "https://archive.org/download/pokemon-2019/122.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 123",
+        "url": "https://archive.org/download/pokemon-2019/123.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 124",
+        "url": "https://archive.org/download/pokemon-2019/124.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 125",
+        "url": "https://archive.org/download/pokemon-2019/125.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 126",
+        "url": "https://archive.org/download/pokemon-2019/126.mp4",
+        "duration_seconds": 1470
+      },
+      {
+        "title": "Pokemon - 127",
+        "url": "https://archive.org/download/pokemon-2019/127.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 128",
+        "url": "https://archive.org/download/pokemon-2019/128.mp4",
+        "duration_seconds": 1471
+      },
+      {
+        "title": "Pokemon - 129",
+        "url": "https://archive.org/download/pokemon-2019/129.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 130",
+        "url": "https://archive.org/download/pokemon-2019/130.mp4",
+        "duration_seconds": 1415
+      },
+      {
+        "title": "Pokemon - 131",
+        "url": "https://archive.org/download/pokemon-2019/131.mp4",
+        "duration_seconds": 1416
+      },
+      {
+        "title": "Pokemon - 132",
+        "url": "https://archive.org/download/pokemon-2019/132.mp4",
+        "duration_seconds": 1416
+      }
+    ]
+  },
+  {
+    "id": "winx-bloom-1980-puto-pocket-monsters-original-series-raw",
+    "series": "Pokemon",
+    "title": "Tập ngắn (1997)",
+    "title_pattern": "Monsters - (\\d+)",
+    "numbering": "title",
+    "episodes": [
+      {
+        "title": "Pokemon - 001",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20001%20-%20Pokemon%21%20Kimi%20ni%20kimeta%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B142D03DA%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 002",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20002%20-%20Taiketsu%21%20Pokemon%20Center%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B99329A35%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 003",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20003%20-%20Pokemon%20GET%20daze%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B09E09A64%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 004",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20004%20-%20Samuraishounen%20no%20chousen%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0B5E9C8F%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 005",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20005%20-%20Nibi%20Gym%20no%20tatakai%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B562AF00F%5D.mp4",
+        "duration_seconds": 1341
+      },
+      {
+        "title": "Pokemon - 006",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20006%20-%20Pippi%20to%20Tsuki%20no%20Ishi%20%5BRAW-R1xR2%5D%5BPuto%5D%5BF1679A56%5D.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Pokemon - 007",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20007%20-%20Hanada%20City%20no%20Suichuuka%20%5BRAW-R2%5D%5BPuto%5D%5B8BCC7D8F%5D.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Pokemon - 008",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20008%20-%20Pokemon%20League%20e%20no%20michi%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B79EC747D%5D.mp4",
+        "duration_seconds": 1390
+      },
+      {
+        "title": "Pokemon - 009",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20009%20-%20Pokemon%20Hisshou%20Manual%20%5BRAW-R2%5D%5BPuto%5D%5BFA6578CF%5D.ia.mp4",
+        "duration_seconds": 1340
+      },
+      {
+        "title": "Pokemon - 010",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20010%20-%20Kakurezato%20no%20Fushigidane%20%5BR2xR2%5D%5BWinxBloom1980%5D%5BBF2CFBB5%5D.mp4",
+        "duration_seconds": 1341
+      },
+      {
+        "title": "Pokemon - 011",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20011%20-%20Hagure%20Pokemon%20Hitokage%20%5BR2xR2%5D%5BWinxBloom1980%5D%5B0680E796%5D.mp4",
+        "duration_seconds": 1341
+      },
+      {
+        "title": "Pokemon - 012",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20012%20-%20Zenigame%20gundan%20toujou%21%20%5BR2xR2%5D%5BWinxBloom1980%5D%5B34062F9E%5D.mp4",
+        "duration_seconds": 1341
+      },
+      {
+        "title": "Pokemon - 013",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20013%20-%20Masaki%20no%20toudai%20%5BR2ESxHulu.jp%5D%5BWinxBloom1980%5D%5B18A3AD44%5D.mp4",
+        "duration_seconds": 1370
+      },
+      {
+        "title": "Pokemon - 014",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20014%20-%20Dengeki%20taiketsu%21%20Kuchiba%20Gym%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B29900830%5D.mp4",
+        "duration_seconds": 1341
+      },
+      {
+        "title": "Pokemon - 015",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20015%20-%20St.%20Anne-gou%20no%20tatakai%21%20%5BRAW-R1xHulu.jpxR2J%5D%5BWinxBloom1980%5D%5B9AC56759%5D.mp4",
+        "duration_seconds": 1370
+      },
+      {
+        "title": "Pokemon - 016",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20016%20-%20Pokemon%20hyouryuuki%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B02D596A8%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 017",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20017%20-%20Kyodai%20Pokemon%20no%20shima%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8F99884B%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 018",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20018%20-%20Aopulco%20no%20kyuujitsu%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B04CFE578%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 019",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20019%20-%20Menokurage%20Dokukurage%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BFE1AC596%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 020",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20020%20-%20Yuurei%20Pokemon%20to%20natsumatsuri%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6554C52E%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 021",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20021%20-%20Bye%20Bye%20Butterfree%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B48B3168D%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 022",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20022%20-%20Cayce%21%20Chounouryoku%20taiketsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BE1F1DAD8%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 023",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20023%20-%20Pokemon%20Tower%20de%20GET%20daze%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2339F680%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 024",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20024%20-%20Ghost%20VS%20Esper%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BCC507F96%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 025",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20025%20-%20Okoranaide%20ne%20Okorizaru%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8066F0DD%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 026",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20026%20-%20Erika%20to%20Kusaihana%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B1716F57B%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 027",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20027%20-%20Sleeper%20to%20Pokemongaeri%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B19F22CD3%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 028",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20028%20-%20Rokon%21%20Breeder%20taiketsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B19716013%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 029",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20029%20-%20Kakutou%20Pokemon%21%20Dai-Battle%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B96180EA5%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 030",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20030%20-%20Koil%20wa%20denkinezumi%20no%20yume%20o%20miru%20ka%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7EA28069%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 031",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20031%20-%20Digder%20ga%20ippai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BE0BB81CC%5D.mp4",
+        "duration_seconds": 1386
+      },
+      {
+        "title": "Pokemon - 032",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20032%20-%20Sekichiku%20ninja%20taiketsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB1777D3E%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 033",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20033%20-%20Hono%27o%20no%20Pokemon%20dai-Race%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B54569BE9%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 034",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20034%20-%20Garura%20no%20komoriuta%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8CD2C1D7%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 035",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20035%20-%20Miniryu%20no%20densetsu%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6D95784B%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 036",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20036%20-%20Arashi%20no%20Cycling%20Road%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9BBE7C91%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 037",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20037%20-%20Metamon%20to%20monomane%20musume%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B876A04FE%5D.mp4",
+        "duration_seconds": 1389
+      },
+      {
+        "title": "Pokemon - 039",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20039%20-%20Pikachu%20no%20mori%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0AA9308C%5D.mp4",
+        "duration_seconds": 1384
+      },
+      {
+        "title": "Pokemon - 040",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20040%20-%20Eevee%204-kyoudai%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BBFA0A7B4%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 041",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20041%20-%20Okiro%21%20Kabigon%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF53ABD4D%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 042",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20042%20-%20Taiketsu%21%20Pokemon%20Gym%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B510B568C%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 043",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20043%20-%20Nasshi-gundan%20daikoushin%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BDC609A54%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 044",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20044%20-%20Paras%20to%20Parasect%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5E491DAB%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 045",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20045%20-%20Utatte%21%20Purin%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC193034D%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 046",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20046%20-%20Fukkatsu%21_%20Kaseki%20Pokemon%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BBDF6B828%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 047",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20047%20-%20Lucky%20no%20Karte%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BECB09E55%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 048",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20048%20-%20Guardy%20to%20Kojiro%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B19207788%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 049",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20049%20-%20Kamonegi%20no%20kamo%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5994CC53%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 050",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20050%20-%20Togepi%20wa%20dare%20no%20mono%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B622A1A08%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 051",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20051%20-%20Fushigidane%20no%20fushigi%20no%20hanazono%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9C9CCAED%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 052",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20052%20-%20Gekitou%21%20Pokemon%20hinamatsuri%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B289382D8%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 053",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20053%20-%20Kodomo%20no%20hi%20da%20yo%20zen%27in%20shuugou%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B57FC693E%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 054",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20054%20-%20Keisatsuken%20Guardy%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B14885D3D%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 055",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20055%20-%20Shutter%20Chance%20wa%20Pikachu%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B34A77E6B%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 056",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20056%20-%20Pokemon%20kenteishiken%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BABB6CACA%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 057",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20057%20-%20Sodate-ya%20no%20himitsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BE45C3FB8%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 058",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20058%20-%20Moero%21%20Guren%20Gym%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B3200B516%5D.mp4",
+        "duration_seconds": 1394
+      },
+      {
+        "title": "Pokemon - 059",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20059%20-%20Kessen%21%20Guren%20Gym%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B375282EA%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 060",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20060%20-%20Kamex%20no%20shima%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B08CC71EB%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 061",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20061%20-%20Hanada%20Gym%21%20Suichuu%20no%20tatakai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B1A4D8FA7%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 062",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20062%20-%20Pippi%20VS%20Purin%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5CAE21AA%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 063",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20063%20-%20Tokiwa%20Gym%21%20Saigo%20no%20Badge%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BBF17048B%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 064",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20064%20-%20Pokemon%20Circus%20no%20Barriard%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6DBFA641%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 065",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20065%20-%20Rouge-La%20no%20Christmas%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEA95F4CA%5D.mp4",
+        "duration_seconds": 1454
+      },
+      {
+        "title": "Pokemon - 066",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20066%20-%20Iwark%20de%20Bivouac%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BD93F1AFE%5D.mp4",
+        "duration_seconds": 1454
+      },
+      {
+        "title": "Pokemon - 067",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20067%20-%20Rival%20taiketsu%21%20Orchid%20kenkyuujo%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8E0CF23C%5D.mp4",
+        "duration_seconds": 1498
+      },
+      {
+        "title": "Pokemon - 068",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20068%20-%20Yadon%20ga%20Yadoran%20ni%20naru-toki%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B660809F9%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 069",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20069%20-%20Naminori%20Pikachu%20no%20densetsu%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEFCFD302%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 070",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20070%20-%20Shokubutsuen%20no%20Kusaihana%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B947FB7D8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 071",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20071%20-%20Pokemon%20The%20Movie%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5FFD527D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 072",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20072%20-%20Nyarth%20no%20aiueo%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB39222F5%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 073",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20073%20-%20Shiten%27nou%20Shiba%20toujou%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4F69B731%5D.mp4",
+        "duration_seconds": 1498
+      },
+      {
+        "title": "Pokemon - 074",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20074%20-%20Gekitotsu%21%20Choukodai%20Pokemon%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B405CDD4D%5D.mp4",
+        "duration_seconds": 1498
+      },
+      {
+        "title": "Pokemon - 075",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20075%20-%20Garagara%20no%20honekombou%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BE80EC8A8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 076",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20076%20-%20Fire%21%20Pokemon%20League-kai%20kaishiki%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B587BB747%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 077",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20077%20-%20Pokemon%20League%20kaimaku%21%20Mizu%20no%20Field%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B01D0CAC6%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 078",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20078%20-%20Ko%27ori%20no%20Field%21%20Hono%27o%20no%20tatakai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0128FC3C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 079",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20079%20-%20Kusa%20no%20Field%21%20Igai%20na%20kyouteki%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B53785F37%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 080",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20080%20-%20Rival%20toujou%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BD43E84EB%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 081",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20081%20-%20Sekiei%20Stadium%21%20VS%20Hiroshi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B84856381%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 082",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20082%20-%20Pokemon%20League%21%20Saigo%20no%20tatakai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BFC64C55D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 083",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20083%20-%20Masara%20Town%21%20Arata-naru%20tabidachi%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC179721F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 084",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20084%20-%20Hikousen%20wa%20fukousen%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B1F951B1D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 085",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20085%20-%20Nangoku%20Pokemon%20to%20GS%20Ball%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B994D26AC%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 086",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20086%20-%20Lapras%20o%20tasukero%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA4335362%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 087",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20087%20-%20Orange%20League%21%20Natsukan%20Gym%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0BEDC865%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 088",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20088%20-%20Kieta%20Pokemon-tachi%20no%20nazo%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B50B2532B%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 089",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20089%20-%20Crystal%20no%20Iwark%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BFF11CF3D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 090",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20090%20-%20Pink%20no%20Pokemonjima%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B43C45888%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 091",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20091%20-%20Kabuto%20no%20kaseki%20no%20himitsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B55655607%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 092",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20092%20-%20Odoru%21%20Pokemon%20Showboat%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9BA1C62F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 093",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20093%20-%20Sayonara%20Koduck%21%20Mata%20kite%20Golduck_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8C5C0474%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 094",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20094%20-%20Sailing%20Joy%21%20Aranami%20o%20koete%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B3C4EB1AE%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 095",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20095%20-%20Navel%20Gym%21%20Yukiyama%20no%20tatakai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BCB473DC9%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 096",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20096%20-%20Oogui%20Kabigon%21%20Dai-Panic%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7AC1FB9E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 097",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20097%20-%20Yuureisen%20to%20yuurei%20Pokemon%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0306FBB9%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 098",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20098%20-%20O-Nyarth-sama%20no%20shima%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6DED26E2%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 099",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20099%20-%20Stryke%20senshi%20no%20hokori%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BAEC174AC%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 100",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20100%20-%20Minami%20no%20shima%20da%20yo%20zen%27in%20shuugou%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BFCB3F7B2%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 101",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20101%20-%20Shiten%27nou%20Kan%27na%21%20Ko%27ori%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6B2407A3%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 102",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20102%20-%20Nidoran%20no%20koimonogatari%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BAB06B4A8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 103",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20103%20-%20Daiheigen%20no%20Koil-tachi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB482ED58%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 104",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20104%20-%20Chikadou%20no%20kaibutsu%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BDD886625%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 105",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20105%20-%20Yuzu%20Gym%21%20Type%20Battle%21%203%20vs%203%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B030222FA%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 106",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20106%20-%20Pikachu%20vs%20Nyarth%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B68361E29%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 107",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20107%20-%20Lizardon%21%20Kimi%20ni%20kimeta%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BED118F96%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 108",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20108%20-%20Hikeshi%20taiketsu%21%20Zenigame%20vs%20Kameil%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B818D11DA%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 109",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20109%20-%20Moe%20yo%21%20Kabigon%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B87AFB37D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 110",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20110%20-%20Tag%20Battle%21%20Saigo%20no%20Gym%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BE59AF31D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 111",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20111%20-%20Koiking%21%20Shinka%20no%20himitsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B00D44AAC%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 112",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20112%20-%20Nyoromo%20to%20Kasumi%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF7061299%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 113",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20113%20-%20Winner%27s%20Cup%21%20Full%20Battle%206%20vs%206%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5352708E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 114",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20114%20-%20Final%20Battle%21%20Kairyu%20toujou%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BAD532698%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 115",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20115%20-%20Sayonara%20Lapras%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B62C9E887%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 116",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20116%20-%20Marumine%20daibakuha%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB9346E05%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 117",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20117%20-%20Kaette-kita%20Masara%20Town%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B3F8FE905%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 118",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20118%20-%20Rival%20taiketsu%21%20Satoshi%20vs%20Shigeru%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC98D5FA0%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 119",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20119%20-%20Wakaba%20Town%21%20Hajimari%20o%20tsugeru%20kaze%20ga%20fuku%20machi%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B23299674%5D.mp4",
+        "duration_seconds": 1477
+      },
+      {
+        "title": "Pokemon - 120",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20120%20-%20Rookie%20no%20Chikorita%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5BAC6F2744%5D.mp4",
+        "duration_seconds": 1477
+      },
+      {
+        "title": "Pokemon - 121",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20121%20-%20Gekitotsu%21%20Heracross%20vs%20Kairos%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B4216F32F%5D.mp4",
+        "duration_seconds": 1477
+      },
+      {
+        "title": "Pokemon - 122",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20122%20-%20Donphan%20no%20tani%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B00B980C8%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 123",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20123%20-%20Houhou%20to%20ayashii%20mori%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B631C9604%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 124",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20124%20-%20Kireihana%20no%20Battle%20Dancing%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5BCA43B259%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 125",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20125%20-%20Itomaru%21%20Daisousasen%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B0D5F7EBB%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 126",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20126%20-%20Bullu%20no%20karei%20na%20seikatsu%21_%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B766256BF%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 127",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20127%20-%20Odoshishi%21%20Maboroshi%20no%20mori%21_%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B93CA9F1A%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 128",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20128%20-%20Ijippari%20no%20Chikorita%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5BFE0A75D2%5D.mp4",
+        "duration_seconds": 1477
+      },
+      {
+        "title": "Pokemon - 129",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20129%20-%20Nuo%20to%20GS%20Ball%21_%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B219EB216%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 130",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20130%20-%20Lediba%20no%20fue%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B086DF550%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 131",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20131%20-%20Hapinurs%20no%20Happy%20Nurse%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5BF9B40494%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 132",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20132%20-%20Dai-Pinch%21%20Madatsubomi%20no%20tou%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B5117E96B%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 133",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20133%20-%20Kikyou%20Gym%21%20O%27ozora%20no%20tatakai%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B258870AA%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 134",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20134%20-%20Nakimushi%20Marill%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B5609F29C%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 135",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20135%20-%20Bakusou%21%20Otachi%20%26%20Togepi%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B8E6169AE%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 136",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20136%20-%20Lizardon%20no%20tani%21%20Mata%20au%20hi-made%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B493BCC2A%5D.mp4",
+        "duration_seconds": 1476
+      },
+      {
+        "title": "Pokemon - 137",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20137%20-%20Dai-Panic%21%20Kimawari%20Contest%21%21%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5BABDE167A%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 138",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20138%20-%20Chikorita%20wa%20go-kigen%20naname%21_%20%5BRAW-R2%5D%5BWinxBloom1980%5D%5B60860C85%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 139",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20139%20-%20Hanekko%20haneta%21%20Daisougen%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BCA3565DE%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 140",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20140%20-%20Nazo%20no%20Superhero%21%20Gligarman%20toujou%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B99B0C936%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 141",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20141%20-%20Mareep%20to%20makiba%20no%20shoujo%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7F36FB6E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 142",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20142%20-%20Battle%20shiyouze%21%20Hassamu%20vs%20Heracross%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEB1A9734%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 143",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20143%20-%20Hinoarashi%21%20GET%20daze%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B478CEB52%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 144",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20144%20-%20Hiwada%20Town%21%20Yadon%20no%20ido%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B81C68F55%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 145",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20145%20-%20Kunugidama%20to%20Bongurinomi%21%20Urayama%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B703203F3%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 146",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20146%20-%20Hiwada%20Gym%21%20Mori%20no%20Battlefield%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B201345C7%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 147",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20147%20-%20Ubame%20no%20mori%21%20Kamonegi%20o%20sagase%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2F169497%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 148",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20148%20-%20Sonansu%20to%20Pokemon%20koukankai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B691B804A%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 149",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20149%20-%20Moero%20Zenigame-dan%21%20Hono%27o%20no%20you%20ni%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF141A39F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 150",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20150%20-%20Wooper%20ga%20ippai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B76413164%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 151",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20151%20-%20Purin%20vs%20Bullou%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4B9F37E7%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 152",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20152%20-%20Dark%20Pokemon%20Delvil%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BDF93148F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 153",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20153%20-%20Waninoko%20wa%20dare%20no%20mono%21_%20Satoshi%20VS%20Kasumi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B84384DD3%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 154",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20154%20-%20Airm%27d%20vs%20Hinoarashi%21%20Hagane%20no%20tsubasa%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4D3952C2%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 155",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20155%20-%20Odore%20Waninoko%21%20Ai%20no%20Step%20o%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B03D277D9%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 156",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20156%20-%20Irochigai%20no%20Yorunozuku%21%20GET%20daze%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B573CF9C2%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 157",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20157%20-%20Ringuma%20de%20dokkiri%21%21%20%5BRAW-R1xHulu.jpxR2J%5D%5BWinxBloom1980%26Puto%5D%5BB4AEF66C%5D.mp4",
+        "duration_seconds": 1475
+      },
+      {
+        "title": "Pokemon - 158",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20158%20-%20Kirinriki%21%20Esper%20Pokemon%20no%20mura%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BD4D82C08%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 159",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20159%20-%20Pokemon%20uranai%21_%20Dairansen%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B96ECB238%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 160",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20160%20-%20Kogane%20Gym%21%20Speed%20%26%20Power%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA28155CE%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 161",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20161%20-%20Miltank%21%20Revenge%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7D445275%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 162",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20162%20-%20Radio-tou%20no%20tatakai%21%20Jikuu%20o%20koete%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B24489CFA%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 163",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20163%20-%20Mushitori%20taikai%21%20Shizenkouen%20de%20GET%20daze%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6DD0906C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 164",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20164%20-%20Usokki%20wa%20doko%20ni%20iru%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC704CE8E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 165",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20165%20-%20Kodai%20Pokemon%20Park%21%20Alph%20no%20iseki%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEFDC3095%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 166",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20166%20-%20Poppo-ya%20no%20densho%20Poppo%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B23E6B2F8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 167",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20167%20-%20Zubat%20no%20yakata%21%20Kiken%20na%20meiro%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA79B133E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 168",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20168%20-%20Capoeira%20VS%20Fushigidane%21%20Kakutou%20taiketsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BCAAC86C7%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 169",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20169%20-%20Jungle%20no%20sambiki%21%20Onsen%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B28FD4755%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 170",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20170%20-%20Azumaou%21%20Fishing%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC6EB8A0D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 171",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20171%20-%20Sayonara%20Rokon%21%20Pokemon%20Beauty%20Contest%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B650F7D36%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 172",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20172%20-%20Tsubotsubo%20VS%20Madatsubomi%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2802219B%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 173",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20173%20-%20Blackie%21%20Yamiyo%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B14510AF6%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 174",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20174%20-%20Ledian%21%20Kaze%20no%20tani%20o%20koete%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB682094A%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 175",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20175%20-%20Sonansu%20no%20mura%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B21875A42%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 176",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20176%20-%20Mezase%20Metamon%20Master%21%20Imite%20futatabi%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEE4CEE6C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 177",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20177%20-%20Nyarth%20to%20Bullou%20to%20Granbull%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7582CE10%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 178",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20178%20-%20Ariados%21%20Nimpou%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4F1C5B16%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 179",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20179%20-%20Habatake%20Yanyanma%21%20Ashita%20no%20sora%20e%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB331C51E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 180",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20180%20-%20Popokko%21%20Kusa%20Pokemon%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B152A558C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 181",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20181%20%28MS1%29%20-%20Mewtwo%21%20Ware%20wa%20koko%20ni%20ari%20%28Part%201%29%20%5BRAW-R3xKIDS%5D%5BWinxBloom1980%5D%5B90706AC9%5D.mp4",
+        "duration_seconds": 1440
+      },
+      {
+        "title": "Pokemon - 182",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20182%20%28MS2%29%20-%20Mewtwo%21%20Ware%20wa%20koko%20ni%20ari%20%28Part%202%29%20%5BRAW-R3xKIDS%5D%5BWinxBloom1980%5D%5B925BAF99%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 183",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20183%20%28MS3%29%20-%20Mewtwo%21%20Ware%20wa%20koko%20ni%20ari%20%28Part%203%29%20%5BRAW-R3xKIDS%5D%5BWinxBloom1980%5D%5BDBB39D0D%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 184",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20184%20%28181%29%20-%20Pikachu%20to%20Pichu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7AFA5A23%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 185",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20185%20%28182%29%20-%20Hellgar%20to%20Togepi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B673D538A%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 186",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20186%20%28183%29%20-%20Yaketa%20tou%21%20Matsuba%20toujou%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B000B387A%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 187",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20187%20%28184%29%20-%20Enju%20Gym%21%20Ghost%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8137FF47%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 188",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20188%20%28185%29%20-%20Eevee%205-shimai%21%20O-cha-kai%20de%20battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BBBF93D66%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 189",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20189%20%28186%29%20-%20Yamikarasu%21%20Ubawareta%20Badge%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF4F983C5%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 190",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20190%20%28187%29%20-%20Teppouo%20no%20sora%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B09B26A63%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 191",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20191%20%28188%29%20-%20Himeguma%20no%20himitsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B80826D44%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 192",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20192%20%28189%29%20-%20Ko%27otta%20Himanuts%20no%20nazo%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5E5ED8A0%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 193",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20193%20%28190%29%20-%20Koko%20hore%20Urimoo%21%20Onsen%20o%20sagase%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B83C3DD8E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 194",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20194%20%28191%29%20-%20Freezer%20VS%20Purin%21%20Fubuki%20no%20naka%20de%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B3A4ADCFC%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 195",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20195%20%28192%29%20-%20Windy%20to%20hono%27o%20no%20ishi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB0A5028A%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 196",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20196%20%28193%29%20-%20Nokotchi%20wa%20nokotchinai%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B499BCD9D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 197",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20197%20%28194%29%20-%20Sonansu%21%20Sou%20nan%20su_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BBCBF8800%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 198",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20198%20%28195%29%20-%20Takeshi%20taoreru%21%20Abunai%20Camp%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BE04888BA%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 199",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20199%20%28196%29%20-%20Ohdile%20vs%20Kamex%21%20Sumo%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BFBB76AA4%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 200",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20200%20%28197%29%20-%20Pokemon%20to%20hanasemasu%21_%20Pokemon%20no%20kotoba%2C%20Pokemon%20no%20kimochi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B35A160C8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 201",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20201%20%28198%29%20-%20Golbat%20vs%20kamen%20no%20jo%27ou%20Musashi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BD7591990%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 202",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20202%20%28199%29%20-%20Doble%20no%20kiseki%21%21%20Asahi%20no%20naka%20de%20kagayaite%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B3D9973CD%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 203",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20203%20%28200%29%20-%20Nidorino%2C%20Nidorina%21%20Takeshi%20no%20bara-iro%20no%20hibi%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7A407F40%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 204",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20204%20%28201%29%20-%20Sayonara%20Chikorita%21_%20Denki%20no%20Labyrinth%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B31656829%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 205",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20205%20%28202%29%20-%20Bayleef%20wa%20doko%20e%20itta%21_%20Herb-batake%20de%20tsukamaete%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B41A18FF8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 206",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20206%20%28203%29%20-%20Naty%20uranai%21%20Miraiyochi%20no%20shimpi%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BDB4AB552%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 207",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20207%20%28204%29%20-%20Pokemon%20kikyuu%20dai-race%21%20Arashi%20o%20koete%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB6864662%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 208",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20208%20%28205%29%20-%20Muchul%20ni%20mou%20muchuu%21%21%20Superstar%20wa%20Pokemon%20ga%20o-suki_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2E70D8E4%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 209",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20209%20%28206%29%20-%20Naminori%20Saidon%20o%20oe%21_%20Mizu%27umi%20no%20tatakai%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF2EA1420%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 210",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20210%20%28207%29%20-%20Kakuleon%20wa%20doko%20ni%20iru%21_%20Mienai%20Pokemon%20ni%20daikonran%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B18E6AFF9%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 211",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20211%20%28208%29%20-%20Mizu%20Pokemongirai%20no%20Joy-san%21_%20Kasumi%20no%20ikari%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF5002BF4%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 212",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20212%20%28209%29%20-%20Seibo%20Miltank%21%20Sabaku%20no%20himitsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B25BBCF27%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 213",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20213%20%28210%29%20-%20Kagayaki%20no%20toudai%21%20Asagi%20City%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5B94504E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 214",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20214%20%28211%29%20-%20Tamba%20Gym%21%20Makkou%20shoubu%20kakutou%20taiketsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF470A77F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 215",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20215%20%28212%29%20-%20Uzumaki%20rettou%21%20Arata-naru%20chousen%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B79412809%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 216",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20216%20%28213%29%20-%20Poppo%20to%20Dekapoppo%21%20Mada%20minu%20sora%20e%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BD84A9D3C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 217",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20217%20%28214%29%20-%20Tabidate%20umi%20e%21%20Chonchi%20gyouretsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC4FA5EA1%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 218",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20218%20%28215%29%20-%20Sunnygo%20de%20Amigo%21%20Ougantou%20no%20taiketsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2CCE234F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 219",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20219%20%28216%29%20-%20Mantine%20to%20chinbotsusen%21%21%20Nazo%20no%20Pokemon%20no%20himitsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0B8F2EB4%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 220",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20220%20%28217%29%20-%20Octank%20to%20Teppouo%21%20Uzumaki%20Cup%20yosen%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B0873E76E%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 221",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20221%20%28218%29%20-%20Uzumaki%20Cup%21%20Mizu%20no%20Colosseum%20de%20dai-Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA52F5079%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 222",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20222%20%28219%29%20-%20Satoshi%20vs%20Kasumi%21%20Uzumaki%20Cup%20saigo%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B56CBA745%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 223",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20223%20%28220%29%20-%20Digder%20no%20mura%20o%20mamore%21%20Otoshiana%20daisakusen%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5C138997%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 224",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20224%20%28221%29%20-%20Gin-iro%20no%20hane%20no%20densetsu%21%20Gingantou%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC677A49D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 225",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20225%20%28222%29%20-%20Nazo%20no%20Pokemon%20X%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9320CDB5%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 226",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20226%20%28223%29%20-%20Toraware%20no%20Lugia%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7960C18D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 227",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20227%20%28224%29%20-%20Lugia%20to%20no%20yakusoku%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2380FC0B%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 228",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20228%20%28225%29%20-%20Tobe%20Hoho-gou%21%20Asagi%20o%20mezashi%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BADDCB6A0%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 229",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20229%20%28226%29%20-%20Asagi%20Gym%21%20VS%20Haganeil%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7D5D7A44%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 230",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20230%20%28227%29%20-%20Sayonara%20Fushigidane%21%20Orchid-tei%20no%20bouken%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB20C0D5C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 231",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20231%20%28228%29%20-%20Efee%20to%20Sakura%21%20Enju%20City%20futatabi%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BECD1FB1C%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 232",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20232%20%28229%29%20-%20Suicune%20to%20Minaki%21%20Ho-oh%20no%20densetsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B377DB144%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 233",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20233%20%28230%29%20-%20Pokemon%20Ride%20de%20tsuppashire%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8DD81865%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 234",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20234%20%28231%29%20-%20Meitantei%20Junsa%21%20Kieta%20tamago%20no%20nazo%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BC564DCA4%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 235",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20235%20%28232%29%20-%20Tamago%2C%20kaeru%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BAD99AE73%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 236",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20236%20%28233%29%20-%20Rocket-dan%20to%20Delibird%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEDE376B6%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 237",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20237%20%28234%29%20-%20Kiri%20no%20naka%20no%20Kyukon%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B7A9083AC%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 238",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20238%20%28235%29%20-%20Bulky%20to%20Karate-ou%20Nobuhiko%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B6019466F%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 239",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20239%20%28236%29%20-%20Natio%20no%20daiyogen%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B81658DC4%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 240",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20240%20%28237%29%20-%20Wataru%20to%20akai%20Gyarados%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B18B96B78%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 241",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20241%20%28238%29%20-%20Akai%20Gyarados%20no%20ikari%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4A2BD9DC%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 242",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20242%20%28239%29%20-%20Inomoo%20to%20fuyu%20no%20Yanagi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B13D5A558%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 243",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20243%20%28240%29%20-%20Choji%20Gym%21%20Ko%27ori%20no%20Battle%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9FBC68E8%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 244",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20244%20%28241%29%20-%20Kireihana%20vs%20Rafflesia%20sougen%20no%20heiwa%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B75CB7C15%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 245",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20245%20%28242%29%20-%20Magcargo%21%20Atsui%20kokoro%20de%20GET%20daze%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9B8C76B1%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 246",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20246%20%28243%29%20-%20Pokemon%20mahou%20de%20daihenshin%21_%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4F070C9A%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 247",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20247%20%28244%29%20-%20Thunder%20to%20Crystal%21%20Mizu%27umi%20no%20himitsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA787DA67%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 248",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20248%20%28245%29%20-%20Futago%20no%20Pupurin%20vs%20Purin%21%20Utau%20Pokemon%20Concert%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BBDC7322D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 249",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20249%20%28246%29%20-%20Yadon%20no%20satori%21%20Satoshi%20no%20satori%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5C895E03%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 250",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20250%20%28247%29%20-%20Nise%20Orchid%21_%20Pokemon%20senryuu%20taiketsu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BD1DA4093%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 251",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20251%20%28248%29%20-%20Pyi%20to%20Pippi%20to%20nagareboshi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B80322A0D%5D.mp4",
+        "duration_seconds": 1500
+      },
+      {
+        "title": "Pokemon - 252",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20252%20%28249%29%20-%20Nyorozo%20no%20shinka%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA14E9512%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 253",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20253%20%28250%29%20-%20Battle%20Park%21%20VS%20Kamex-Lizardon-Fushigibana%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEC4C5F72%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 254",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20254%20%28251%29%20-%20Nyorotono%20to%20Cheerleading%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4D395C6D%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 255",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20255%20%28252%29%20-%20Ko%27ori%20no%20doukutsu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BCBDCE912%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 256",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20256%20%28253%29%20-%20Ibuki%20to%20Miniryu%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B3D0228DD%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 257",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20257%20%28254%29%20-%20Fusube%20Gym%20no%20ryuu%20no%20kiba%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B25488ABF%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 258",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20258%20%28255%29%20-%20Kairyu%21%20Gekirin%20hatsudou%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BDABBA923%5D.mp4",
+        "duration_seconds": 1440
+      },
+      {
+        "title": "Pokemon - 259",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20259%20%28256%29%20-%20Fusube%20Gym%21%20Saigo%20no%20Badge%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B9F33D84B%5D.mp4",
+        "duration_seconds": 1440
+      },
+      {
+        "title": "Pokemon - 260",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20260%20%28257%29%20-%20Sonano%21_%20Gym%20Badge%20to%20Sonansu%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B10AB9732%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 261",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20261%20%28258%29%20-%20Ryugu%20Gym%21%20Mizu%20no%20naka%20de%20Battle%20daze%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B52168473%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 262",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20262%20%28259%29%20-%20Lapras%20no%20uta%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B2244DFA1%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 263",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20263%20%28260%29%20-%20Tamago%20o%20mamore%21%20Arashi%20no%20naka%20de%20umareta%20inochi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B67AC0573%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 264",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20264%20%28261%29%20-%20Entei%20to%20onsen%20no%20nakama-tachi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BB9EA92AE%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 265",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20265%20%28262%29%20-%20Yadoking%21%20Ouja%20no%20shirushi%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BCBD420A2%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 266",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20266%20%28263%29%20-%20Nanako%20to%20Elekid%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B081B047B%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 267",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20267%20%28264%29%20-%20Yoguirus%20gambaru%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B8AF44D0F%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 268",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20268%20%28265%29%20-%20Fushigi%20no%20kuni%20no%20Unown%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4E17CA65%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 269",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20269%20%28266%29%20-%20Banguirus%20to%20Yoguirus%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BA5C5C1A2%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 270",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20270%20%28267%29%20-%20Nyura%20to%20sei-naru%20hono%27o%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B02C33A6C%5D.mp4",
+        "duration_seconds": 1439
+      },
+      {
+        "title": "Pokemon - 271",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20271%20%28268%29%20-%20Shirogane%20taikai%21%20Shigeru%20futatabi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BFB9BD493%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 272",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20272%20%28269%29%20-%20Yosen%20League%21%20Magmarashi%20hono%27o%20no%20Battle%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B497B1127%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 273",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20273%20%28270%29%20-%20Meganium%20vs%20Fushigidane%21%20Kusa-type%20no%20iji%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B19506129%5D.mp4",
+        "duration_seconds": 1499
+      },
+      {
+        "title": "Pokemon - 274",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20274%20%28271%29%20-%20Kesshou%20Tournament%21%20Full%20Battle%206%20VS%206%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5A7DE567%5D.mp4",
+        "duration_seconds": 1500
+      },
+      {
+        "title": "Pokemon - 275",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20275%20%28272%29%20-%20Rival%20taiketsu%21%20Kamex%20VS%20Lizardon%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B5EC3250B%5D.mp4",
+        "duration_seconds": 1500
+      },
+      {
+        "title": "Pokemon - 276",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20276%20%28273%29%20-%20Bashamo%20futatabi%21%20Hadzuki%20to%20no%20tatakai%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BF486B919%5D.mp4",
+        "duration_seconds": 1500
+      },
+      {
+        "title": "Pokemon - 277",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20277%20%28274%29%20-%20Full%20Battle%20no%20hate%20ni%21%20Sorezore%20no%20michi%21%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B4344BB04%5D.mp4",
+        "duration_seconds": 1500
+      },
+      {
+        "title": "Pokemon - 278",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20278%20%28275%29%20v2%20-%20Sayonara...%20Soshite%2C%20tabidachi%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5BEAA1DB44%5D.mp4",
+        "duration_seconds": 1440
+      },
+      {
+        "title": "Pokemon - 279",
+        "url": "https://archive.org/download/winx-bloom-1980-puto-pocket-monsters-original-series-raw/Pocket%20Monsters%20-%20279%20%28276%29%20-%20Pikachu%20to%20no%20wakare...%21%20%5BRAW-KIDS%5D%5BWinxBloom1980%5D%5B96A847EA%5D.mp4",
+        "duration_seconds": 1465
+      }
+    ]
+  },
+  {
+    "id": "pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312",
+    "series": "Pokemon",
+    "title": "Tập dài",
+    "title_pattern": "\\(Movie\\) \\d+ - \\[(?:劇場版ポケットモンスター |ポケモン・ザ・ムービー)?([^\\]]+)\\]",
+    "episodes": [
+      {
+        "title": "Pokemon - ミュウツーの逆襲",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2001%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%84%E3%83%BC%E3%81%AE%E9%80%86%E8%A5%B2%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5112
+      },
+      {
+        "title": "Pokemon - 幻のポケモン ルギア爆誕",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2002%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E5%B9%BB%E3%81%AE%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%20%E3%83%AB%E3%82%AE%E3%82%A2%E7%88%86%E8%AA%95%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4841
+      },
+      {
+        "title": "Pokemon - 結晶塔の帝王 エンテイ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2003%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E7%B5%90%E6%99%B6%E5%A1%94%E3%81%AE%E5%B8%9D%E7%8E%8B%20%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A4%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4416
+      },
+      {
+        "title": "Pokemon - セレビィ 時を超えた遭遇",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2004%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%BB%E3%83%AC%E3%83%93%E3%82%A3%20%E6%99%82%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E9%81%AD%E9%81%87%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4508
+      },
+      {
+        "title": "Pokemon - 水の都の護神 ラティアスとラティオス",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2005%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E6%B0%B4%E3%81%AE%E9%83%BD%E3%81%AE%E8%AD%B7%E7%A5%9E%20%E3%83%A9%E3%83%86%E3%82%A3%E3%82%A2%E3%82%B9%E3%81%A8%E3%83%A9%E3%83%86%E3%82%A3%E3%82%AA%E3%82%B9%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4302
+      },
+      {
+        "title": "Pokemon - アドバンスジェネレーション 七夜の願い星 ジラーチ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2006%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E4%B8%83%E5%A4%9C%E3%81%AE%E9%A1%98%E3%81%84%E6%98%9F%20%E3%82%B8%E3%83%A9%E3%83%BC%E3%83%81%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4878
+      },
+      {
+        "title": "Pokemon - アドバンスジェネレーション 裂空の訪問者 デオキシス",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2007%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E8%A3%82%E7%A9%BA%E3%81%AE%E8%A8%AA%E5%95%8F%E8%80%85%20%E3%83%87%E3%82%AA%E3%82%AD%E3%82%B7%E3%82%B9%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5894
+      },
+      {
+        "title": "Pokemon - アドバンスジェネレーション ミュウと波導の勇者 ルカリオ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2008%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%9F%E3%83%A5%E3%82%A6%E3%81%A8%E6%B3%A2%E5%B0%8E%E3%81%AE%E5%8B%87%E8%80%85%20%E3%83%AB%E3%82%AB%E3%83%AA%E3%82%AA%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5989
+      },
+      {
+        "title": "Pokemon - アドバンスジェネレーション ポケモンレンジャーと蒼海の王子 マナフィ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2009%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%A2%E3%83%89%E3%83%90%E3%83%B3%E3%82%B9%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%81%A8%E8%92%BC%E6%B5%B7%E3%81%AE%E7%8E%8B%E5%AD%90%20%E3%83%9E%E3%83%8A%E3%83%95%E3%82%A3%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 6325
+      },
+      {
+        "title": "Pokemon - ダイヤモンド・パール ディアルガVSパルキアVSダークライ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2010%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%91%E3%83%BC%E3%83%AB%20%E3%83%87%E3%82%A3%E3%82%A2%E3%83%AB%E3%82%ACVS%E3%83%91%E3%83%AB%E3%82%AD%E3%82%A2VS%E3%83%80%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5390
+      },
+      {
+        "title": "Pokemon - ダイヤモンド・パール ギラティナと氷空の花束 シェイミ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2011%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%91%E3%83%BC%E3%83%AB%20%E3%82%AE%E3%83%A9%E3%83%86%E3%82%A3%E3%83%8A%E3%81%A8%E6%B0%B7%E7%A9%BA%E3%81%AE%E8%8A%B1%E6%9D%9F%20%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%9F%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5776
+      },
+      {
+        "title": "Pokemon - ダイヤモンド・パール アルセウス 超克の時空へ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2012%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%91%E3%83%BC%E3%83%AB%20%E3%82%A2%E3%83%AB%E3%82%BB%E3%82%A6%E3%82%B9%20%E8%B6%85%E5%85%8B%E3%81%AE%E6%99%82%E7%A9%BA%E3%81%B8%5D%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5643
+      },
+      {
+        "title": "Pokemon - ダイヤモンド・パール 幻影の覇者 ゾロアーク",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2013%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%91%E3%83%BC%E3%83%AB%20%E5%B9%BB%E5%BD%B1%E3%81%AE%E8%A6%87%E8%80%85%20%E3%82%BE%E3%83%AD%E3%82%A2%E3%83%BC%E3%82%AF%5D%20-%20Amazon%20JP%20WEB-DL%201920x1040%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5726
+      },
+      {
+        "title": "Pokemon - ベストウイッシュ ビクティニと白き英雄 レシラム",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2014%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%99%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A4%E3%83%83%E3%82%B7%E3%83%A5%20%E3%83%93%E3%82%AF%E3%83%86%E3%82%A3%E3%83%8B%E3%81%A8%E7%99%BD%E3%81%8D%E8%8B%B1%E9%9B%84%20%E3%83%AC%E3%82%B7%E3%83%A9%E3%83%A0%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5761
+      },
+      {
+        "title": "Pokemon - ベストウイッシュ ビクティニと黒き英雄 ゼクロム",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2014%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%99%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A4%E3%83%83%E3%82%B7%E3%83%A5%20%E3%83%93%E3%82%AF%E3%83%86%E3%82%A3%E3%83%8B%E3%81%A8%E9%BB%92%E3%81%8D%E8%8B%B1%E9%9B%84%20%E3%82%BC%E3%82%AF%E3%83%AD%E3%83%A0%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5740
+      },
+      {
+        "title": "Pokemon - ベストウイッシュ キュレムVS聖剣士 ケルディオ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2015%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%99%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A4%E3%83%83%E3%82%B7%E3%83%A5%20%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%A0VS%E8%81%96%E5%89%A3%E5%A3%AB%20%E3%82%B1%E3%83%AB%E3%83%87%E3%82%A3%E3%82%AA%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4275
+      },
+      {
+        "title": "Pokemon - ベストウイッシュ 神速のゲノセクト ミュウツー覚醒",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2016%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%99%E3%82%B9%E3%83%88%E3%82%A6%E3%82%A4%E3%83%83%E3%82%B7%E3%83%A5%20%E7%A5%9E%E9%80%9F%E3%81%AE%E3%82%B2%E3%83%8E%E3%82%BB%E3%82%AF%E3%83%88%20%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%84%E3%83%BC%E8%A6%9A%E9%86%92%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4316
+      },
+      {
+        "title": "Pokemon - XY 破壊の繭とディアンシー",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2017%20-%20%5B%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BCXY%20%E7%A0%B4%E5%A3%8A%E3%81%AE%E7%B9%AD%E3%81%A8%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3%E3%82%B7%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4557
+      },
+      {
+        "title": "Pokemon - XY 光輪の超魔神 フーパ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2018%20-%20%5B%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BCXY%20%E5%85%89%E8%BC%AA%E3%81%AE%E8%B6%85%E9%AD%94%E7%A5%9E%20%E3%83%95%E3%83%BC%E3%83%91%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 4715
+      },
+      {
+        "title": "Pokemon - XY&Z ボルケニオンと機巧のマギアナ",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2019%20-%20%5B%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BCXY%26Z%20%E3%83%9C%E3%83%AB%E3%82%B1%E3%83%8B%E3%82%AA%E3%83%B3%E3%81%A8%E6%A9%9F%E5%B7%A7%E3%81%AE%E3%83%9E%E3%82%AE%E3%82%A2%E3%83%8A%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5624
+      },
+      {
+        "title": "Pokemon - キミにきめた！",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2020%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%82%AD%E3%83%9F%E3%81%AB%E3%81%8D%E3%82%81%E3%81%9F%EF%BC%81%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5819
+      },
+      {
+        "title": "Pokemon - みんなの物語",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2021%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AE%E7%89%A9%E8%AA%9E%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5855
+      },
+      {
+        "title": "Pokemon - ミュウツーの逆襲 EVOLUTION",
+        "url": "https://archive.org/download/pocket-monster-pokemon-gekijouban-movies-01-22-amazon-jp-web-dl-1040p-1080p-abyss_202312/Pocket%20Monster%20%28Pokemon%29%20-%20%5BGekijouban%20%28Movies%29%2001-22%5D%20-%20%5B%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%5D%20-%20Amazon%20JP%20WEB-DL%201040p-1080p%20%5BABYSS%5D/Pocket%20Monster%20%28Pokemon%29%20-%20Gekijouban%20%28Movie%29%2022%20-%20%5B%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%84%E3%83%BC%E3%81%AE%E9%80%86%E8%A5%B2%20EVOLUTION%5D%20-%20Amazon%20JP%20WEB-DL%201920x1080%20%5BABYSS%5D.mp4",
+        "duration_seconds": 5792
+      }
+    ]
   }
 ]
