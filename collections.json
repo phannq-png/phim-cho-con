@@ -2,6 +2,8 @@
   {
     "id": "anpanman-episodes-1-600",
     "title": "Anpanman (tập ngắn)",
+    "numbering": "title",
+    "start": "140",
     "episodes": [
       {
         "title": "Anpanman - 0001",

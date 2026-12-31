@@ -1,4 +1,11 @@
-import { formatDuration, nextEpisode, parseEpisode, selectEpisodes } from "./episodes.js";
+import {
+  findEpisode,
+  formatDuration,
+  getLabels,
+  nextEpisode,
+  parseEpisode,
+  selectEpisodes,
+} from "./episodes.js";
 
 const SDK_URL = "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1";
 const SDK_TIMEOUT_MS = 15000;
@@ -32,12 +39,15 @@ function maxCount(collection) {
 }
 
 function loadProgress(collection) {
+  const first = findEpisode(collection.start ?? "", getLabels(collection)) ?? 1;
   try {
     const saved = JSON.parse(localStorage.getItem(`progress:${collection.id}`));
-    const next = parseEpisode(String(saved.next), collection.episodes.length) ?? 1;
+    const savedNext = parseEpisode(String(saved.next), collection.episodes.length) ?? 1;
+    // 1 means nothing was played yet, or the collection was finished
+    const next = savedNext === 1 ? first : savedNext;
     return { next, count: parseEpisode(String(saved.count), maxCount(collection)) ?? 1 };
   } catch {
-    return { next: 1, count: 1 };
+    return { next: first, count: 1 };
   }
 }
 
@@ -147,14 +157,21 @@ function createCard(collection) {
   const summary = form.querySelector(".summary");
   const total = collection.episodes.length;
   const limit = maxCount(collection);
+  const labels = getLabels(collection);
+  const lastNumber = parseInt(labels.at(-1), 10);
 
   form.querySelector(".title").textContent = collection.title;
-  form.querySelector(".total").textContent = `/ ${total}`;
+  form.querySelector(".total").textContent = `/ ${lastNumber}`;
 
   const getCount = () => parseEpisode(countInput.value, limit);
 
+  function describeInvalidStart() {
+    const number = parseEpisode(numberInput.value, lastNumber);
+    return number ? `Không có tập ${number}` : `Nhập số tập từ 1 đến ${lastNumber}`;
+  }
+
   function refresh() {
-    const start = parseEpisode(numberInput.value, total);
+    const start = findEpisode(numberInput.value, labels);
     const count = getCount();
     numberInput.setAttribute("aria-invalid", String(start === null));
     countInput.setAttribute("aria-invalid", String(count === null));
@@ -164,7 +181,7 @@ function createCard(collection) {
     });
     if (start === null || count === null) {
       summary.textContent =
-        start === null ? `Nhập số tập từ 1 đến ${total}` : `Mỗi lần phát từ 1 đến ${limit} tập`;
+        start === null ? describeInvalidStart() : `Mỗi lần phát từ 1 đến ${limit} tập`;
       return;
     }
     const episodes = selectEpisodes(collection.episodes, start, count);
@@ -176,7 +193,7 @@ function createCard(collection) {
   }
 
   function showProgress({ next, count }) {
-    numberInput.value = next;
+    numberInput.value = labels[next - 1];
     countInput.value = count;
     refresh();
   }
@@ -201,7 +218,7 @@ function createCard(collection) {
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    const start = parseEpisode(numberInput.value, total);
+    const start = findEpisode(numberInput.value, labels);
     if (busy || !castContext) return;
     const count = getCount();
     if (start === null || count === null) {
@@ -215,7 +232,7 @@ function createCard(collection) {
       await play(selectEpisodes(collection.episodes, start, count));
       const progress = { next: nextEpisode(total, start, count), count };
       saveProgress(collection, progress);
-      showProgress(progress);
+      showProgress(loadProgress(collection));
       busy = false;
       showPlayerState();
     } catch (error) {

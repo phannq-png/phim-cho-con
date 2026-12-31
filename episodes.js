@@ -26,3 +26,23 @@ export function formatDuration(episodes) {
   if (minutes % 60) parts.push(`${minutes % 60} phút`);
   return `khoảng ${parts.join(" ")}`;
 }
+
+// Labels are what people see and type. Collections with numbering "title" use the episode
+// number in the title ("Anpanman - 0140a" -> "140a"), others use the position in the list.
+export function getLabels(collection) {
+  return collection.episodes.map((episode, index) => {
+    const match = collection.numbering === "title" && episode.title.match(/(\d+)([a-z]?)$/);
+    return match ? `${Number(match[1])}${match[2]}` : String(index + 1);
+  });
+}
+
+// Returns the position (from 1) of the typed label. "140" finds the first part of episode 140.
+export function findEpisode(text, labels) {
+  const match = text.trim().toLowerCase().match(/^0*(\d+)([a-z]?)$/);
+  if (!match) return null;
+  const [, number, part] = match;
+  const index = labels.findIndex((label) =>
+    part ? label === number + part : parseInt(label, 10) === Number(number),
+  );
+  return index === -1 ? null : index + 1;
+}
