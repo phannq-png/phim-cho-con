@@ -126,6 +126,13 @@ main {
   font-size: 1.75rem;
 }
 
+/* Holding the button must not scroll the page or select its text */
+.start-step {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
 /* Keeps the buttons wide enough to tap on small phones */
 @media (max-width: 24rem) {
   .collection { padding: 1rem; }

@@ -194,6 +194,36 @@ function openFilmList(collection, filmNames, current, onChoose) {
   dialog.querySelector("[aria-current]")?.scrollIntoView({ block: "center" });
 }
 
+// A tap runs the action once; holding the button repeats it, faster after two seconds
+function repeatWhileHeld(button, action) {
+  let timer;
+  let held = false;
+  const stop = () => clearTimeout(timer);
+
+  function repeat(count) {
+    // A disabled button gets no pointerup, so the end of the list has to stop the timer
+    if (button.disabled) return;
+    held = true;
+    action();
+    timer = setTimeout(repeat, count < 15 ? 130 : 40, count + 1);
+  }
+
+  button.addEventListener("pointerdown", (event) => {
+    stop();
+    held = false;
+    if (event.button === 0) timer = setTimeout(repeat, 450, 0);
+  });
+  ["pointerup", "pointercancel", "pointerleave"].forEach((type) =>
+    button.addEventListener(type, stop),
+  );
+  button.addEventListener("contextmenu", (event) => event.preventDefault());
+  button.addEventListener("click", (event) => {
+    // Skip the click that ends a hold; keyboard clicks have detail 0
+    if (held && event.detail !== 0) return;
+    action();
+  });
+}
+
 function createCard(collection, filmNames) {
   const template = document.querySelector("#collection-template");
   const form = template.content.firstElementChild.cloneNode(true);
@@ -254,7 +284,7 @@ function createCard(collection, filmNames) {
   numberInput.addEventListener("input", refresh);
   // Steps through the list, so missing episodes are skipped and 140a is followed by 140b
   startButtons.forEach((button) =>
-    button.addEventListener("click", () => {
+    repeatWhileHeld(button, () => {
       const start = findEpisode(numberInput.value, labels);
       const position =
         start === null ? loadProgress(collection).next : start + Number(button.dataset.step);
