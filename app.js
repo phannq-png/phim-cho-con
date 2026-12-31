@@ -149,7 +149,52 @@ function showPlayerState() {
 
 // --- Page ---
 
-function createCard(collection) {
+// Lists the films of a collection with their names. Choosing one only fills in the number,
+// so a wrong tap does not interrupt the TV.
+function openFilmList(collection, filmNames, current, onChoose) {
+  const dialog = document.createElement("dialog");
+  dialog.className = "films";
+  dialog.setAttribute("aria-label", `Danh sách phim ${collection.series}`);
+  const close = document.createElement("button");
+  close.type = "button";
+  close.className = "close";
+  close.textContent = "Đóng";
+  close.addEventListener("click", () => dialog.close());
+  const list = document.createElement("ol");
+  collection.episodes.forEach((episode, index) => {
+    const names = filmNames[episode.title];
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "film";
+    if (index + 1 === current) button.setAttribute("aria-current", "true");
+    const addLine = (className, text, lang) => {
+      const line = document.createElement("span");
+      line.className = className;
+      line.textContent = text;
+      if (lang) line.lang = lang;
+      button.append(line);
+    };
+    addLine("film-vi", `${index + 1}. ${names?.vi ?? episode.title}`);
+    if (names) addLine("film-ja", names.ja, "ja");
+    addLine("film-time", formatDuration([episode]));
+    button.addEventListener("click", () => {
+      onChoose(index + 1);
+      dialog.close();
+    });
+    const item = document.createElement("li");
+    item.append(button);
+    list.append(item);
+  });
+  dialog.append(list, close);
+  // A tap outside the list lands on the dialog itself
+  dialog.addEventListener("click", (event) => event.target === dialog && dialog.close());
+  dialog.addEventListener("close", () => dialog.remove());
+  document.body.append(dialog);
+  dialog.showModal();
+  dialog.querySelector("[aria-current]")?.scrollIntoView({ block: "center" });
+}
+
+function createCard(collection, filmNames) {
   const template = document.querySelector("#collection-template");
   const form = template.content.firstElementChild.cloneNode(true);
   const numberInput = form.querySelector(".start");
@@ -187,10 +232,11 @@ function createCard(collection) {
       return;
     }
     const episodes = selectEpisodes(collection.episodes, start, count);
+    const nameOf = (episode) => filmNames[episode.title]?.vi ?? episode.title;
     const names =
       episodes.length === 1
-        ? episodes[0].title
-        : `${episodes[0].title} → ${episodes.at(-1).title} (${episodes.length} tập)`;
+        ? nameOf(episodes[0])
+        : `${nameOf(episodes[0])} → ${nameOf(episodes.at(-1))} (${episodes.length} tập)`;
     summary.textContent = [names, formatDuration(episodes)].filter(Boolean).join(" · ");
   }
 
@@ -245,6 +291,20 @@ function createCard(collection) {
       refreshButtons();
     }
   });
+
+  if (collection.episodes.some((episode) => filmNames[episode.title])) {
+    const listButton = document.createElement("button");
+    listButton.type = "button";
+    listButton.className = "open-films";
+    listButton.textContent = "Danh sách phim";
+    listButton.addEventListener("click", () =>
+      openFilmList(collection, filmNames, findEpisode(numberInput.value, labels), (position) => {
+        numberInput.value = labels[position - 1];
+        refresh();
+      }),
+    );
+    form.querySelector(".title").after(listButton);
+  }
 
   showProgress(loadProgress(collection));
   return form;
@@ -353,12 +413,15 @@ stopButton.addEventListener("click", async () => {
 });
 
 try {
-  const [collections, playlists] = await Promise.all(
-    ["collections.json", "playlists.json"].map(fetchJson),
+  const [collections, playlists, filmNames] = await Promise.all(
+    ["collections.json", "playlists.json", "titles.json"].map(fetchJson),
   );
   document
     .querySelector("#collections")
-    .append(...collections.map(createCard), ...playlists.map(createPlaylistCard));
+    .append(
+      ...collections.map((collection) => createCard(collection, filmNames)),
+      ...playlists.map(createPlaylistCard),
+    );
   createSeriesButtons([...collections, ...playlists]);
   try {
     await startCast();

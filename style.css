@@ -172,6 +172,68 @@ button:disabled {
   outline-offset: 3px;
 }
 
+.open-films {
+  min-height: 3.25rem;
+  margin-bottom: 1rem;
+  border: 2px solid var(--line);
+  background: transparent;
+  color: inherit;
+}
+
+.films {
+  width: min(100% - 1.5rem, 34rem);
+  max-height: 88dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--card);
+  color: var(--text);
+}
+
+.films[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.films::backdrop { background: rgb(0 0 0 / 0.6); }
+
+.films ol {
+  flex: 1;
+  margin: 0;
+  padding: 0.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+}
+
+.films li + li { border-top: 1px solid var(--line); }
+
+.film {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.75rem;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+
+.film[aria-current="true"] { background: var(--bg); }
+
+.film-ja,
+.film-time {
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.close {
+  flex: none;
+  height: 3.5rem;
+  border-radius: 0;
+  background: var(--text);
+  color: var(--card);
+}
+
 footer {
   position: sticky;
   bottom: 0;
