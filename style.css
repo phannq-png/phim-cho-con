@@ -306,6 +306,13 @@ footer {
   color: var(--card);
 }
 
+#debug {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
 #continue {
   height: 4.5rem;
   margin-bottom: 0.75rem;

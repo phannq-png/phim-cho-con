@@ -22,10 +22,16 @@ const SHORT_EPISODES = "Tập ngắn";
 const messageElement = document.querySelector("#message");
 const stopButton = document.querySelector("#stop");
 const continueButton = document.querySelector("#continue");
+// Temporary: shows what the TV reports, to find out how it treats pictures
+const debugElement = document.querySelector("#debug");
+// A second tap this soon would skip an episode
+const CONTINUE_PAUSE_MS = 4000;
 
 let castContext = null;
 let player = null;
 let busy = false;
+// Kept because the SDK may stop tracking the media object while a picture is shown
+let loadedQueue = null;
 let cardUrls = [];
 // Lesson numbers as typed by people, in reading order
 let lessons = [];
@@ -171,25 +177,43 @@ async function play(items) {
   }
   showMessage(`Đang tải ${items.find((item) => item.title).title}… có thể mất tới 1 phút`);
   const session = castContext.getCurrentSession();
-  await waitUntilPlaying(session, await loadQueue(session, items));
+  // Remembered so the button still works after the page is reopened
+  localStorage.setItem("cardQueue", items.some((item) => item.card) ? "1" : "");
+  loadedQueue = await loadQueue(session, items);
+  // A picture never "plays" like a video, so the TV accepting the queue is all there is to wait for
+  if (!items[0].card) await waitUntilPlaying(session, loadedQueue);
 }
 
-function isShowingCard() {
-  return player.isConnected && Boolean(player.mediaInfo?.contentType?.startsWith("image/"));
+// What the TV is showing, asked from the session because the remote player can miss pictures
+function readTv() {
+  const session = castContext?.getCurrentSession();
+  const media = session?.getMediaSession() ?? null;
+  const item = media?.items?.find(({ itemId }) => itemId === media.currentItemId);
+  const info = media?.media ?? item?.media ?? player?.mediaInfo ?? null;
+  return { session, media, info, type: info?.contentType ?? "" };
+}
+
+// The button also shows when a queue with cards was sent and the TV does not say what it is on
+function updateContinueButton() {
+  const { session, media, type } = readTv();
+  const isCard = type.startsWith("image/");
+  const unsure = !busy && localStorage.getItem("cardQueue") === "1" && !type.startsWith("video/");
+  continueButton.hidden = !session || !(isCard || unsure);
+  debugElement.textContent = session
+    ? `TV: ${type || "?"} · ${media?.playerState ?? "?"} · ${media?.idleReason ?? "-"} · mục ${media?.currentItemId ?? "?"} · ${player?.playerState ?? "?"}`
+    : "";
+  return Boolean(session) && isCard;
 }
 
 function showPlayerState() {
   refreshButtons();
-  const showingCard = isShowingCard();
-  continueButton.hidden = !showingCard || busy;
-  // Stays disabled after a tap until the TV leaves the card, so a double tap cannot skip
-  if (!showingCard) continueButton.disabled = false;
+  const showingCard = updateContinueButton();
   if (busy) return;
   const title = player.mediaInfo?.metadata?.title;
-  if (!player.isConnected) {
-    showMessage("Sẵn sàng");
-  } else if (showingCard) {
+  if (showingCard) {
     showMessage("Bé đọc xong thì người lớn bấm Tiếp tục");
+  } else if (!player.isConnected) {
+    showMessage("Sẵn sàng");
   } else if (player.playerState === chrome.cast.media.PlayerState.PAUSED) {
     showMessage(`Đang tạm dừng: ${title}`);
   } else if (player.isMediaLoaded && title) {
@@ -528,21 +552,28 @@ function connectPlayer() {
     showPlayerState,
   );
   showPlayerState();
+  // Pictures do not always raise events, so also look regularly
+  setInterval(() => {
+    const { media } = readTv();
+    media?.getStatus(null, () => {}, () => {});
+    updateContinueButton();
+  }, STATUS_REQUEST_MS);
 }
 
 continueButton.addEventListener("click", () => {
-  const session = castContext.getCurrentSession();
-  const media = session?.getMediaSession();
-  if (!media) return;
+  const { session, media, info } = readTv();
+  const queue = media ?? loadedQueue;
+  if (!session) return;
   const failed = (error) => {
     console.error("Continue failed", error);
-    continueButton.disabled = false;
     showMessage(describeError(error));
   };
   continueButton.disabled = true;
+  setTimeout(() => (continueButton.disabled = false), CONTINUE_PAUSE_MS);
   // Nothing follows the last card, so the TV is switched off instead
-  if (player.mediaInfo?.customData?.lastCard) session.endSession(true);
-  else media.queueNext(() => {}, failed);
+  if (info?.customData?.lastCard) session.endSession(true);
+  else if (queue) queue.queueNext(() => {}, failed);
+  else showMessage("Chưa điều khiển được TV, bấm Dừng rồi Phát lại");
 });
 
 stopButton.addEventListener("click", async () => {
