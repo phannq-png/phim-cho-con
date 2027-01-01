@@ -15,15 +15,13 @@ export function selectEpisodes(episodes, start, count) {
 // Cards are picked at random, and repeat only after all of them have been shown. The TV stays on a card until an adult moves on.
 export function withReadingCards(episodes, cards, startWithCard = false, random = Math.random) {
   let pool = [];
-  const nextCard = (lastCard) => {
+  const nextCard = () => {
     if (!pool.length) pool = [...cards];
     const [card] = pool.splice(Math.floor(random() * pool.length), 1);
-    return { card, lastCard };
+    return { card };
   };
-  const items = startWithCard ? [nextCard(false)] : [];
-  episodes.forEach((episode, index) => {
-    items.push(episode, nextCard(index === episodes.length - 1));
-  });
+  const items = startWithCard ? [nextCard()] : [];
+  episodes.forEach((episode) => items.push(episode, nextCard()));
   return items;
 }
 
