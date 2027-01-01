@@ -180,7 +180,8 @@ async function play(items) {
     showMessage("Chọn TV để phát…");
     await castContext.requestSession();
   }
-  showMessage(`Đang tải ${items.find((item) => item.title).title}… có thể mất tới 1 phút`);
+  // After the last episode only cards are left, so there is no film name to show
+  showMessage(items[0].card ? "Đang chuyển thẻ…" : `Đang tải ${items[0].title}… có thể mất tới 1 phút`);
   const session = castContext.getCurrentSession();
   const media = await loadQueue(session, items);
   // Remembered to continue after a card, also when the page was closed in between
@@ -618,7 +619,7 @@ try {
   // The TV downloads the pictures itself, so it needs full addresses
   cards = lessons.map(({ lesson }, index) => ({
     lesson: parseInt(lesson, 10),
-    url: new URL(`cards/${String(index + 1).padStart(2, "0")}.png`, location.href).href,
+    url: new URL(`cards/${String(index + 1).padStart(3, "0")}.png`, location.href).href,
   }));
   document
     .querySelector("#collections")

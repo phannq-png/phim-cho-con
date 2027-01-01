@@ -11,8 +11,11 @@ export function selectEpisodes(episodes, start, count) {
   return episodes.slice(start - 1, start - 1 + count);
 }
 
-// Puts a reading card after every episode, and with `startWithCard` also before the first one.
-// Cards are picked at random, and repeat only after all of them have been shown. The TV stays on a card until an adult moves on.
+const CARDS_PER_BREAK = 3;
+
+// Puts reading cards after every episode, and with `startWithCard` also before the first one.
+// Cards are picked at random, and repeat only after all of them have been shown. The TV stays on
+// a card until an adult moves on.
 export function withReadingCards(episodes, cards, startWithCard = false, random = Math.random) {
   let pool = [];
   const nextCard = () => {
@@ -20,8 +23,9 @@ export function withReadingCards(episodes, cards, startWithCard = false, random 
     const [card] = pool.splice(Math.floor(random() * pool.length), 1);
     return { card };
   };
-  const items = startWithCard ? [nextCard()] : [];
-  episodes.forEach((episode) => items.push(episode, nextCard()));
+  const readingBreak = () => Array.from({ length: CARDS_PER_BREAK }, nextCard);
+  const items = startWithCard ? readingBreak() : [];
+  episodes.forEach((episode) => items.push(episode, ...readingBreak()));
   return items;
 }
 
