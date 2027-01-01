@@ -115,10 +115,8 @@ main {
   margin-top: 1rem;
 }
 
-.number.count,
-.number.lesson { width: 4.5rem; }
+.number.count { width: 4.5rem; }
 
-.count-row[hidden],
 .modes[hidden] { display: none; }
 
 .modes {
@@ -147,10 +145,7 @@ main {
   color: var(--card);
 }
 
-.lesson-row span { white-space: nowrap; }
-
 .step,
-.lesson-step,
 .start-step {
   flex: 1;
   height: 3.5rem;
