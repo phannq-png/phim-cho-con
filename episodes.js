@@ -11,6 +11,16 @@ export function selectEpisodes(episodes, start, count) {
   return episodes.slice(start - 1, start - 1 + count);
 }
 
+// Puts a reading card after every episode. The TV stays on a card until an adult moves on.
+// No card is repeated as long as there are at least as many cards as episodes.
+export function withReadingCards(episodes, cards, random = Math.random) {
+  const pool = [...cards];
+  return episodes.flatMap((episode, index) => {
+    const [card] = pool.splice(Math.floor(random() * pool.length), 1);
+    return [episode, { card, lastCard: index === episodes.length - 1 }];
+  });
+}
+
 export function nextEpisode(total, start, count) {
   const next = start + count;
   return next > total ? 1 : next;

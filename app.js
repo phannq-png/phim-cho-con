@@ -5,6 +5,7 @@ import {
   nextEpisode,
   parseEpisode,
   selectEpisodes,
+  withReadingCards,
 } from "./episodes.js";
 
 const SDK_URL = "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1";
@@ -14,13 +15,17 @@ const LOAD_TIMEOUT_MS = 60000;
 const POLL_MS = 250;
 const MAX_COUNT = 20;
 const STATUS_REQUEST_MS = 2000;
+// Collections whose title starts with this get a reading card after every episode
+const SHORT_EPISODES = "Tập ngắn";
 
 const messageElement = document.querySelector("#message");
 const stopButton = document.querySelector("#stop");
+const continueButton = document.querySelector("#continue");
 
 let castContext = null;
 let player = null;
 let busy = false;
+let cardUrls = [];
 
 function showMessage(text) {
   messageElement.textContent = text;
@@ -58,12 +63,15 @@ function saveProgress(collection, progress) {
 
 // --- Casting ---
 
-function buildQueue(episodes) {
-  return episodes.map((episode) => {
-    const media = new chrome.cast.media.MediaInfo(episode.url, "video/mp4");
-    media.streamType = chrome.cast.media.StreamType.BUFFERED;
+function buildQueue(items) {
+  return items.map(({ url, title, card, lastCard }) => {
+    const media = new chrome.cast.media.MediaInfo(card ?? url, card ? "image/png" : "video/mp4");
+    media.streamType = card
+      ? chrome.cast.media.StreamType.NONE
+      : chrome.cast.media.StreamType.BUFFERED;
     media.metadata = new chrome.cast.media.GenericMediaMetadata();
-    media.metadata.title = episode.title;
+    media.metadata.title = card ? "Bé đọc nhé" : title;
+    if (card) media.customData = { lastCard };
     return new chrome.cast.media.QueueItem(media);
   });
 }
@@ -122,22 +130,33 @@ function describeError(error) {
   }
 }
 
-async function play(episodes) {
+async function play(episodes, withCards) {
   if (!castContext.getCurrentSession()) {
     showMessage("Chọn TV để phát…");
     await castContext.requestSession();
   }
   showMessage(`Đang tải ${episodes[0].title}… có thể mất tới 1 phút`);
   const session = castContext.getCurrentSession();
-  await waitUntilPlaying(session, await loadQueue(session, episodes));
+  const items = withCards ? withReadingCards(episodes, cardUrls) : episodes;
+  await waitUntilPlaying(session, await loadQueue(session, items));
+}
+
+function isShowingCard() {
+  return player.isConnected && Boolean(player.mediaInfo?.contentType?.startsWith("image/"));
 }
 
 function showPlayerState() {
   refreshButtons();
+  const showingCard = isShowingCard();
+  continueButton.hidden = !showingCard || busy;
+  // Stays disabled after a tap until the TV leaves the card, so a double tap cannot skip
+  if (!showingCard) continueButton.disabled = false;
   if (busy) return;
   const title = player.mediaInfo?.metadata?.title;
   if (!player.isConnected) {
     showMessage("Sẵn sàng");
+  } else if (showingCard) {
+    showMessage("Bé đọc xong thì người lớn bấm Tiếp tục");
   } else if (player.playerState === chrome.cast.media.PlayerState.PAUSED) {
     showMessage(`Đang tạm dừng: ${title}`);
   } else if (player.isMediaLoaded && title) {
@@ -321,7 +340,8 @@ function createCard(collection, filmNames) {
     busy = true;
     refreshButtons();
     try {
-      await play(selectEpisodes(collection.episodes, start, count));
+      const episodes = selectEpisodes(collection.episodes, start, count);
+      await play(episodes, collection.title.startsWith(SHORT_EPISODES));
       const progress = { next: nextEpisode(total, start, count), count };
       saveProgress(collection, progress);
       showProgress(loadProgress(collection));
@@ -442,6 +462,21 @@ function connectPlayer() {
   showPlayerState();
 }
 
+continueButton.addEventListener("click", () => {
+  const session = castContext.getCurrentSession();
+  const media = session?.getMediaSession();
+  if (!media) return;
+  const failed = (error) => {
+    console.error("Continue failed", error);
+    continueButton.disabled = false;
+    showMessage(describeError(error));
+  };
+  continueButton.disabled = true;
+  // Nothing follows the last card, so the TV is switched off instead
+  if (player.mediaInfo?.customData?.lastCard) session.endSession(true);
+  else media.queueNext(() => {}, failed);
+});
+
 stopButton.addEventListener("click", async () => {
   try {
     // Choosing the TV joins what it is already playing, which can then be stopped
@@ -457,8 +492,12 @@ stopButton.addEventListener("click", async () => {
 });
 
 try {
-  const [collections, playlists, filmNames] = await Promise.all(
-    ["collections.json", "playlists.json", "titles.json"].map(fetchJson),
+  const [collections, playlists, filmNames, sentences] = await Promise.all(
+    ["collections.json", "playlists.json", "titles.json", "cards.json"].map(fetchJson),
+  );
+  // The TV downloads the pictures itself, so it needs full addresses
+  cardUrls = sentences.map(
+    (_, index) => new URL(`cards/${String(index + 1).padStart(2, "0")}.png`, location.href).href,
   );
   document
     .querySelector("#collections")
