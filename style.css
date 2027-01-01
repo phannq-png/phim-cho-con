@@ -115,7 +115,12 @@ main {
   margin-top: 1rem;
 }
 
-.number.count { width: 4.5rem; }
+.number.count,
+.number.max-lesson { width: 4.5rem; }
+
+.count-row[hidden] { display: none; }
+
+.lesson-row span { white-space: nowrap; }
 
 .modes[hidden] { display: none; }
 
@@ -146,6 +151,7 @@ main {
 }
 
 .step,
+.lesson-step,
 .start-step {
   flex: 1;
   height: 3.5rem;

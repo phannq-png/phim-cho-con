@@ -31,7 +31,11 @@ let player = null;
 let busy = false;
 // Kept because the SDK may stop tracking the media object while a picture is shown
 let loadedQueue = null;
-let cardUrls = [];
+let cards = [];
+// Lessons the child has not reached yet are left out; the first lesson is 3, the last one 80
+const FIRST_LESSON = 3;
+const LAST_LESSON = 80;
+const DEFAULT_MAX_LESSON = 30;
 
 function showMessage(text) {
   messageElement.textContent = text;
@@ -73,11 +77,29 @@ function loadReadingMode() {
   return saved === "off" || saved === "start" ? saved : "after";
 }
 
+function loadMaxLesson() {
+  const saved = parseEpisode(localStorage.getItem("maxLesson") ?? "", LAST_LESSON);
+  return saved >= FIRST_LESSON ? saved : DEFAULT_MAX_LESSON;
+}
+
+function showMaxLesson() {
+  document.querySelectorAll(".max-lesson").forEach((input) => {
+    input.value = loadMaxLesson();
+    input.setAttribute("aria-invalid", "false");
+  });
+}
+
+function saveMaxLesson(lesson) {
+  localStorage.setItem("maxLesson", Math.min(LAST_LESSON, Math.max(FIRST_LESSON, lesson)));
+  showMaxLesson();
+}
+
 function showReadingMode() {
   const mode = loadReadingMode();
   document.querySelectorAll(".mode").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
   });
+  document.querySelectorAll(".has-cards .lesson-row").forEach((row) => (row.hidden = mode === "off"));
 }
 
 // --- Casting ---
@@ -365,7 +387,23 @@ function createCard(collection, filmNames) {
   );
 
   if (hasCards) {
+    form.classList.add("has-cards");
     form.querySelector(".modes").hidden = false;
+    const maxInput = form.querySelector(".max-lesson");
+    maxInput.addEventListener("focus", () => maxInput.select());
+    maxInput.addEventListener("input", () => {
+      const lesson = parseEpisode(maxInput.value, LAST_LESSON);
+      const valid = lesson >= FIRST_LESSON;
+      maxInput.setAttribute("aria-invalid", String(!valid));
+      // Not saveMaxLesson: rewriting the field would get in the way of typing
+      if (valid) localStorage.setItem("maxLesson", lesson);
+    });
+    maxInput.addEventListener("change", showMaxLesson);
+    form.querySelectorAll(".lesson-step").forEach((button) =>
+      button.addEventListener("click", () =>
+        saveMaxLesson(loadMaxLesson() + Number(button.dataset.step)),
+      ),
+    );
     form.querySelectorAll(".mode").forEach((button) =>
       button.addEventListener("click", () => {
         localStorage.setItem("reading", button.dataset.mode);
@@ -392,7 +430,11 @@ function createCard(collection, filmNames) {
       const items =
         mode === "off"
           ? episodes
-          : withReadingCards(episodes, cardUrls, mode === "start");
+          : withReadingCards(
+              episodes,
+              cards.filter(({ lesson }) => lesson <= loadMaxLesson()).map(({ url }) => url),
+              mode === "start",
+            );
       await play(items);
       const progress = { next: nextEpisode(total, start, count), count };
       saveProgress(collection, progress);
@@ -551,19 +593,21 @@ stopButton.addEventListener("click", async () => {
 });
 
 try {
-  const [collections, playlists, filmNames, cards] = await Promise.all(
+  const [collections, playlists, filmNames, lessons] = await Promise.all(
     ["collections.json", "playlists.json", "titles.json", "cards.json"].map(fetchJson),
   );
   // The TV downloads the pictures itself, so it needs full addresses
-  cardUrls = cards.map(
-    (_, index) => new URL(`cards/${String(index + 1).padStart(2, "0")}.png`, location.href).href,
-  );
+  cards = lessons.map(({ lesson }, index) => ({
+    lesson: parseInt(lesson, 10),
+    url: new URL(`cards/${String(index + 1).padStart(2, "0")}.png`, location.href).href,
+  }));
   document
     .querySelector("#collections")
     .append(
       ...collections.map((collection) => createCard(collection, filmNames)),
       ...playlists.map(createPlaylistCard),
     );
+  showMaxLesson();
   showReadingMode();
   createSeriesButtons([...collections, ...playlists]);
   try {

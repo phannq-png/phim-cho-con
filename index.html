@@ -44,6 +44,12 @@
         <button class="mode" type="button" data-mode="after">Sau mỗi tập</button>
         <button class="mode" type="button" data-mode="start">Từ đầu</button>
       </div>
+      <div class="count-row lesson-row" hidden>
+        <span>Đến bài</span>
+        <button class="lesson-step" type="button" data-step="-1" aria-label="Giảm bài">−</button>
+        <input class="number max-lesson" type="text" inputmode="numeric" maxlength="2" autocomplete="off" aria-label="Đến bài">
+        <button class="lesson-step" type="button" data-step="1" aria-label="Tăng bài">+</button>
+      </div>
       <p class="summary"></p>
       <button class="play" type="submit" disabled>▶ Phát</button>
     </form>

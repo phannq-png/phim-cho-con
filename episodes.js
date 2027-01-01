@@ -12,10 +12,11 @@ export function selectEpisodes(episodes, start, count) {
 }
 
 // Puts a reading card after every episode, and with `startWithCard` also before the first one.
-// Cards are picked at random without repeats. The TV stays on a card until an adult moves on.
+// Cards are picked at random, and repeat only after all of them have been shown. The TV stays on a card until an adult moves on.
 export function withReadingCards(episodes, cards, startWithCard = false, random = Math.random) {
-  const pool = [...cards];
+  let pool = [];
   const nextCard = (lastCard) => {
+    if (!pool.length) pool = [...cards];
     const [card] = pool.splice(Math.floor(random() * pool.length), 1);
     return { card, lastCard };
   };
