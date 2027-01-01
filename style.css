@@ -115,9 +115,42 @@ main {
   margin-top: 1rem;
 }
 
-.number.count { width: 4.5rem; }
+.number.count,
+.number.lesson { width: 4.5rem; }
+
+.count-row[hidden],
+.modes[hidden] { display: none; }
+
+.modes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.modes span { width: 100%; }
+
+.mode {
+  flex: 1;
+  width: auto;
+  min-height: 3rem;
+  border: 2px solid var(--line);
+  background: transparent;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.mode[aria-pressed="true"] {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--card);
+}
+
+.lesson-row span { white-space: nowrap; }
 
 .step,
+.lesson-step,
 .start-step {
   flex: 1;
   height: 3.5rem;

@@ -3,6 +3,7 @@ import {
   formatDuration,
   getLabels,
   nextEpisode,
+  nextLesson,
   parseEpisode,
   selectEpisodes,
   withReadingCards,
@@ -26,6 +27,8 @@ let castContext = null;
 let player = null;
 let busy = false;
 let cardUrls = [];
+// Lesson numbers as typed by people, in reading order
+let lessons = [];
 
 function showMessage(text) {
   messageElement.textContent = text;
@@ -59,6 +62,37 @@ function loadProgress(collection) {
 
 function saveProgress(collection, progress) {
   localStorage.setItem(`progress:${collection.id}`, JSON.stringify(progress));
+}
+
+// The lesson to read next, shared by all films
+function loadLesson() {
+  return findEpisode(localStorage.getItem("lesson") ?? "", lessons) ?? 1;
+}
+
+function showLesson() {
+  document.querySelectorAll(".lesson").forEach((input) => {
+    input.value = lessons[loadLesson() - 1];
+    input.setAttribute("aria-invalid", "false");
+  });
+}
+
+function saveLesson(position) {
+  localStorage.setItem("lesson", lessons[position - 1]);
+  showLesson();
+}
+
+// "off": no reading cards, "after": one after every episode, "start": also before the first one
+function loadReadingMode() {
+  const saved = localStorage.getItem("reading");
+  return saved === "off" || saved === "start" ? saved : "after";
+}
+
+function showReadingMode() {
+  const mode = loadReadingMode();
+  document.querySelectorAll(".mode").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
+  });
+  document.querySelectorAll(".has-cards .lesson-row").forEach((row) => (row.hidden = mode === "off"));
 }
 
 // --- Casting ---
@@ -130,14 +164,13 @@ function describeError(error) {
   }
 }
 
-async function play(episodes, withCards) {
+async function play(items) {
   if (!castContext.getCurrentSession()) {
     showMessage("Chọn TV để phát…");
     await castContext.requestSession();
   }
-  showMessage(`Đang tải ${episodes[0].title}… có thể mất tới 1 phút`);
+  showMessage(`Đang tải ${items.find((item) => item.title).title}… có thể mất tới 1 phút`);
   const session = castContext.getCurrentSession();
-  const items = withCards ? withReadingCards(episodes, cardUrls) : episodes;
   await waitUntilPlaying(session, await loadQueue(session, items));
 }
 
@@ -252,6 +285,8 @@ function createCard(collection, filmNames) {
   const startButtons = form.querySelectorAll(".start-step");
   const summary = form.querySelector(".summary");
   const total = collection.episodes.length;
+  const hasCards = collection.title.startsWith(SHORT_EPISODES);
+  const lessonInput = form.querySelector(".lesson");
   const limit = maxCount(collection);
   const labels = getLabels(collection);
   const lastNumber = parseInt(labels.at(-1), 10);
@@ -327,6 +362,31 @@ function createCard(collection, filmNames) {
     }),
   );
 
+  if (hasCards) {
+    form.classList.add("has-cards");
+    form.querySelector(".modes").hidden = false;
+    form.querySelectorAll(".mode").forEach((button) =>
+      button.addEventListener("click", () => {
+        localStorage.setItem("reading", button.dataset.mode);
+        showReadingMode();
+      }),
+    );
+    lessonInput.addEventListener("focus", () => lessonInput.select());
+    lessonInput.addEventListener("input", () => {
+      const position = findEpisode(lessonInput.value, lessons);
+      lessonInput.setAttribute("aria-invalid", String(position === null));
+      // Not saveLesson: rewriting the field would get in the way of typing
+      if (position !== null) localStorage.setItem("lesson", lessons[position - 1]);
+    });
+    lessonInput.addEventListener("change", showLesson);
+    form.querySelectorAll(".lesson-step").forEach((button) =>
+      button.addEventListener("click", () => {
+        const position = loadLesson() + Number(button.dataset.step);
+        saveLesson(Math.min(lessons.length, Math.max(1, position)));
+      }),
+    );
+  }
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const start = findEpisode(numberInput.value, labels);
@@ -341,7 +401,15 @@ function createCard(collection, filmNames) {
     refreshButtons();
     try {
       const episodes = selectEpisodes(collection.episodes, start, count);
-      await play(episodes, collection.title.startsWith(SHORT_EPISODES));
+      const mode = hasCards ? loadReadingMode() : "off";
+      const lesson = loadLesson();
+      const items =
+        mode === "off"
+          ? episodes
+          : withReadingCards(episodes, cardUrls, lesson, mode === "start");
+      await play(items);
+      const cardsUsed = items.length - episodes.length;
+      if (cardsUsed) saveLesson(nextLesson(lessons.length, lesson, cardsUsed));
       const progress = { next: nextEpisode(total, start, count), count };
       saveProgress(collection, progress);
       showProgress(loadProgress(collection));
@@ -492,19 +560,22 @@ stopButton.addEventListener("click", async () => {
 });
 
 try {
-  const [collections, playlists, filmNames, sentences] = await Promise.all(
+  const [collections, playlists, filmNames, cards] = await Promise.all(
     ["collections.json", "playlists.json", "titles.json", "cards.json"].map(fetchJson),
   );
   // The TV downloads the pictures itself, so it needs full addresses
-  cardUrls = sentences.map(
+  cardUrls = cards.map(
     (_, index) => new URL(`cards/${String(index + 1).padStart(2, "0")}.png`, location.href).href,
   );
+  lessons = cards.map((card) => String(parseInt(card.lesson, 10)));
   document
     .querySelector("#collections")
     .append(
       ...collections.map((collection) => createCard(collection, filmNames)),
       ...playlists.map(createPlaylistCard),
     );
+  showLesson();
+  showReadingMode();
   createSeriesButtons([...collections, ...playlists]);
   try {
     await startCast();

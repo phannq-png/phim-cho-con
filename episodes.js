@@ -11,14 +11,20 @@ export function selectEpisodes(episodes, start, count) {
   return episodes.slice(start - 1, start - 1 + count);
 }
 
-// Puts a reading card after every episode. The TV stays on a card until an adult moves on.
-// No card is repeated as long as there are at least as many cards as episodes.
-export function withReadingCards(episodes, cards, random = Math.random) {
-  const pool = [...cards];
-  return episodes.flatMap((episode, index) => {
-    const [card] = pool.splice(Math.floor(random() * pool.length), 1);
-    return [episode, { card, lastCard: index === episodes.length - 1 }];
+// Puts a reading card after every episode, and with `startWithCard` also before the first one,
+// taking the lessons in order from position `start`. The TV stays on a card until an adult moves on.
+export function withReadingCards(episodes, cards, start, startWithCard = false) {
+  let used = 0;
+  const nextCard = (lastCard) => ({ card: cards[(start - 1 + used++) % cards.length], lastCard });
+  const items = startWithCard ? [nextCard(false)] : [];
+  episodes.forEach((episode, index) => {
+    items.push(episode, nextCard(index === episodes.length - 1));
   });
+  return items;
+}
+
+export function nextLesson(total, start, count) {
+  return ((start - 1 + count) % total) + 1;
 }
 
 export function nextEpisode(total, start, count) {
